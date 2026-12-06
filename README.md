@@ -24,7 +24,7 @@ Reúne em um repositório que se baixa e usa localmente:
 Requer Python 3.10+.
 
 ```powershell
-git clone <url-deste-repositorio> seb-normas
+git clone https://github.com/Janderson-eng/seb-normas.git
 ```
 ```powershell
 cd seb-normas

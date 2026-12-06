@@ -221,7 +221,7 @@ Como trabalhos futuros, propõem-se: (i) avaliação com gestores da operação 
 
 ## Disponibilidade
 
-Código, catálogo, conjunto de avaliação e scripts: repositório seb-normas (licença MIT). Os documentos normativos e os dados pertencem aos órgãos emissores e são obtidos por cada usuário nas fontes oficiais.
+Código, catálogo, conjunto de avaliação e scripts: https://github.com/Janderson-eng/seb-normas (licença MIT). Os documentos normativos e os dados pertencem aos órgãos emissores e são obtidos por cada usuário nas fontes oficiais.
 
 ## Referências
 
