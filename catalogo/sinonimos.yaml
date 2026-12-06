@@ -1,0 +1,98 @@
+# Sinônimos do setor elétrico: linguagem do dia a dia da operação -> redação normativa.
+#
+# A expansão é de mão única: se a consulta contém um termo de "usuario" (como as pessoas
+# falam), a busca aceita também os termos de "norma" (como as normas escrevem). Termos da
+# norma NÃO são expandidos, porque os documentos já usam esse vocabulário e a expansão só
+# traria ruído (medido na avaliação: ver artigo).
+# Expressões com várias palavras são buscadas por proximidade (NEAR), aceitando plural e gênero.
+#
+# origem: "dominio"  = vocabulário usual do setor, independente da avaliação;
+#         "avaliacao" = motivado por erros observados nos conjuntos de avaliação.
+# Ao relatar ganhos, separe os dois tipos para não superestimar o efeito.
+
+grupos:
+  # --- Interrupções e restabelecimento ---
+  - usuario: ["blecaute", "apagão", "desligamento geral"]
+    norma: ["recomposição", "restabelecimento"]
+    origem: avaliacao
+  - usuario: ["falta de energia", "queda de energia", "falta de luz", "sem energia"]
+    norma: ["interrupção"]
+    origem: dominio
+  - usuario: ["desligamento programado"]
+    norma: ["interrupção programada", "intervenção programada"]
+    origem: dominio
+  - usuario: ["corte de energia", "corte de luz"]
+    norma: ["suspensão do fornecimento"]
+    origem: dominio
+
+  # --- Operação ---
+  - usuario: ["operação remota", "telecomando"]
+    norma: ["teleassistida", "operação teleassistida"]
+    origem: avaliacao
+  - usuario: ["COS", "COD", "centro de controle"]
+    norma: ["centro de operação"]
+    origem: dominio
+  - usuario: ["SCADA", "supervisório"]
+    norma: ["supervisão e controle"]
+    origem: dominio
+  - usuario: ["temporal", "tempestade", "chuva forte", "vendaval"]
+    norma: ["evento climático", "eventos climáticos", "evento meteorológico"]
+    origem: dominio
+  - usuario: ["poda de árvore", "poda de árvores", "galho na rede"]
+    norma: ["poda", "vegetação"]
+    origem: dominio
+  - usuario: ["chamado de emergência"]
+    norma: ["ocorrência emergencial", "atendimento emergencial"]
+    origem: dominio
+
+  # --- Equipamentos ---
+  - usuario: ["trafo"]
+    norma: ["transformador"]
+    origem: dominio
+  - usuario: ["LT"]
+    norma: ["linha de transmissão"]
+    origem: dominio
+  - usuario: ["relé"]
+    norma: ["proteção"]
+    origem: dominio
+  - usuario: ["medidor"]
+    norma: ["sistema de medição", "medição"]
+    origem: dominio
+
+  # --- Consumidor e comercial ---
+  - usuario: ["aparelho queimado", "equipamento queimado", "eletrodoméstico queimado"]
+    norma: ["dano elétrico", "danos elétricos", "ressarcimento"]
+    origem: avaliacao
+  - usuario: ["conta de luz", "conta de energia"]
+    norma: ["fatura"]
+    origem: dominio
+  - usuario: ["cliente"]
+    norma: ["consumidor", "unidade consumidora"]
+    origem: dominio
+  - usuario: ["ligação nova", "nova ligação"]
+    norma: ["conexão"]
+    origem: dominio
+  - usuario: ["multa"]
+    norma: ["penalidade"]
+    origem: dominio
+
+  # --- Qualidade ---
+  - usuario: ["tensão baixa", "subtensão"]
+    norma: ["tensão precária", "tensão crítica"]
+    origem: dominio
+  - usuario: ["oscilação de tensão", "pico de tensão"]
+    norma: ["variação de tensão", "perturbação"]
+    origem: dominio
+  - usuario: ["flicker"]
+    norma: ["cintilação", "flutuação de tensão"]
+    origem: dominio
+
+  # --- Geração distribuída ---
+  - usuario: ["energia solar", "painel solar", "placa solar", "placas solares"]
+    norma: ["geração distribuída", "microgeração", "minigeração"]
+    origem: dominio
+
+  # --- Documentos ---
+  - usuario: ["significado", "o que significa"]
+    norma: ["glossário", "definições"]
+    origem: avaliacao

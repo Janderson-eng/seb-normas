@@ -20,9 +20,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import config
-from .catalogo import Norma, expansoes_glossario, normas
+from .catalogo import Norma, expansoes_glossario, normas, sinonimos
 from .extrair import EXTENSOES, extrair
-from .texto import normalizar, segmentar, tokens
+from .texto import normalizar, segmentar, sem_acentos, tokens
 
 ESQUEMA = """
 CREATE TABLE IF NOT EXISTS documentos (
@@ -213,18 +213,86 @@ def _termo_fts(tok: str, radicalizar: bool = True) -> str:
     return f'"{r}"*' if len(r) >= 4 else f'"{r}"'
 
 
-def montar_consulta(consulta: str, modo: str = "e", expandir: bool = True, radicalizar: bool = True) -> str:
+def _norm_mesmo_tamanho(texto: str) -> str:
+    """Minúsculas sem acento preservando o comprimento (para mapear posições ao original)."""
+    saida = []
+    for c in texto:
+        n = sem_acentos(c).lower()
+        saida.append(n if len(n) == 1 else c)
+    return "".join(saida)
+
+
+def _termo_sinonimo(termo: str, radicalizar: bool) -> str:
+    """Expressão FTS5 de um termo de sinônimo: frase para várias palavras; radical se seguro."""
+    palavras = normalizar(termo).split()
+    if len(palavras) > 1:
+        # NEAR com radicais: aceita plural/gênero e palavras de ligação ("linha de transmissão")
+        uteis = tokens(termo)
+        if len(uteis) > 1:
+            partes = [_termo_sinonimo(u, radicalizar) for u in uteis]
+            partes = [p if not p.startswith("(") else f'"{normalizar(u)}"' for p, u in zip(partes, uteis)]
+            return f"NEAR({' '.join(partes)}, {len(palavras)})"
+        termo = uteis[0] if uteis else termo
+    if termo.isupper():
+        return f'"{normalizar(termo)}"'
+    r = radical(termo) if radicalizar else normalizar(termo)
+    if radicalizar and len(r) >= 5:
+        return f'"{r}"*'
+    base = normalizar(termo)  # palavra curta: prefixo seria ambíguo ("rele" -> "relevante")
+    return f'("{base}" OR "{base}s")'
+
+
+def extrair_sinonimos(consulta: str, radicalizar: bool = True) -> tuple[str, list[str]]:
+    """Encontra expressões do catálogo de sinônimos na consulta.
+
+    Devolve a consulta sem os trechos reconhecidos e a lista de grupos FTS5 (um por trecho).
+    Expressões mais longas têm prioridade ("interrupção programada" antes de "interrupção").
+    """
+    grupos = sinonimos()
+    if not grupos:
+        return consulta, []
+    # mão única: só os termos do usuário disparam a expansão para os termos da norma
+    termos = sorted(((t, g) for g in grupos for t in g.get("usuario", [])), key=lambda x: -len(x[0]))
+    original, norm = list(consulta), _norm_mesmo_tamanho(consulta)
+    achados: dict[int, list[str]] = {}  # id do grupo -> termos do usuário encontrados
+    grupo_por_id: dict[int, dict] = {}
+    for termo, grupo in termos:
+        if termo.isupper():  # sigla: só casa em maiúsculas
+            alvo_txt, padrao = "".join(original), r"(?<!\w)" + re.escape(termo) + r"(?!\w)"
+        else:
+            alvo_txt, padrao = norm, r"(?<!\w)" + re.escape(_norm_mesmo_tamanho(termo)) + r"(?!\w)"
+        m = re.search(padrao, alvo_txt)
+        if not m:
+            continue
+        for k in range(m.start(), m.end()):
+            original[k] = " "
+        norm = norm[: m.start()] + " " * (m.end() - m.start()) + norm[m.end():]
+        achados.setdefault(id(grupo), []).append(termo)  # vários termos do mesmo grupo: um OU só
+        grupo_por_id[id(grupo)] = grupo
+    expressoes = []
+    for gid, usados in achados.items():
+        alts = dict.fromkeys(_termo_sinonimo(t, radicalizar) for t in [*usados, *grupo_por_id[gid].get("norma", [])])
+        expressoes.append("(" + " OR ".join(alts) + ")")
+    return "".join(original), expressoes
+
+
+def montar_consulta(consulta: str, modo: str = "e", expandir: bool = True, radicalizar: bool = True,
+                    usar_sinonimos: bool = True) -> str:
     """Converte a consulta do usuário em expressão FTS5.
 
     - Frases entre aspas são mantidas como frase.
+    - Expressões do catálogo de sinônimos viram grupos OU ("blecaute" -> recomposição...).
     - Siglas do glossário são expandidas: DEC -> ("dec" OR "duracao equivalente").
     - modo "e" exige todos os termos; modo "ou" aceita qualquer um.
     """
     frases = re.findall(r'"([^"]+)"', consulta)
     resto = re.sub(r'"[^"]+"', " ", consulta)
+    grupos_sin: list[str] = []
+    if usar_sinonimos:
+        resto, grupos_sin = extrair_sinonimos(resto, radicalizar)
     toks = tokens(resto)
     exp = expansoes_glossario(toks) if expandir else {}
-    partes = []
+    partes = list(grupos_sin)
     for tok in toks:
         termo = _termo_fts(tok, radicalizar)
         if exp.get(tok):
@@ -255,10 +323,11 @@ def buscar(consulta: str, limite: int = 10, orgao: str = "", doc: str = "", segm
            estrategia: str = "completa") -> tuple[list[Resultado], dict]:
     """Busca ranqueada (BM25). Em modo "auto", tenta E e, se vazio, recorre a OU.
 
-    estrategia "completa" = radicalização + expansão de siglas; "simples" = termos literais
-    (linha de base usada na avaliação do artigo).
+    estrategia: "simples" = termos literais (linha de base); "lexica" = radicalização +
+    expansão de siglas; "completa" = lexica + catálogo de sinônimos do setor (padrão).
     """
-    opc = {"expandir": estrategia == "completa", "radicalizar": estrategia == "completa"}
+    avancada = estrategia in ("lexica", "completa")
+    opc = {"expandir": avancada, "radicalizar": avancada, "usar_sinonimos": estrategia == "completa"}
     inicio = time.perf_counter()
     with closing(conectar(caminho_indice)) as con:
         tentativas = [consulta] if bruto else (
@@ -280,17 +349,23 @@ def buscar(consulta: str, limite: int = 10, orgao: str = "", doc: str = "", segm
             FROM trechos JOIN documentos d ON d.id = trechos.doc_id
             WHERE trechos MATCH ? {where_extra}
             ORDER BY score LIMIT ?"""
-        usada, linhas = "", []
+        usadas, linhas, vistos = [], [], set()
         for expr in tentativas:
-            if not expr.strip():
+            if not expr.strip() or len(linhas) >= limite:
                 continue
-            usada = expr
             try:
-                linhas = con.execute(sql, [expr, *params, limite]).fetchall()
+                novas = con.execute(sql, [expr, *params, limite]).fetchall()
             except sqlite3.OperationalError as e:
                 raise ValueError(f"consulta inválida para o índice: {expr!r} ({e})") from e
-            if linhas:
-                break
+            # resultados com todos os termos (E) vêm primeiro; se forem poucos, completa com OU
+            for r in novas:
+                chave = (r["doc_id"], r["pagina"], r["secao"], r["trecho"])
+                if chave not in vistos and len(linhas) < limite:
+                    vistos.add(chave)
+                    linhas.append(r)
+            if novas:
+                usadas.append(expr)
+        usada = " ⟶ ".join(usadas) if usadas else (tentativas[0] if tentativas else "")
     res = [Resultado(r["doc_id"], r["titulo"], r["orgao"], r["secao"], int(r["pagina"]),
                      r["trecho"], round(-r["score"], 3), bool(r["verificar"]), r["caminho"], r["url"])
            for r in linhas]

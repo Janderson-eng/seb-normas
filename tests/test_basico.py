@@ -93,3 +93,32 @@ def test_busca_flexiona_plural(indice_temporario):
 def test_busca_recorre_a_ou_quando_e_vazio(indice_temporario):
     res, info = indice.buscar("religação inexistentetermo", caminho_indice=indice_temporario)
     assert res and " OR " in info["expressao"]
+
+
+def test_glossario_casa_palavra_inteira():
+    # "erac" não deve casar dentro de "operacao"
+    siglas = [t.get("sigla") for t in catalogo.buscar_glossario("ERAC")]
+    assert siglas == ["ERAC"]
+
+
+def test_sinonimos_expandem_linguagem_do_dia_a_dia():
+    expr = indice.montar_consulta("aparelho queimado")
+    assert '"aparelh"*' in expr and '"queimad"*' in expr and '"ressarciment"*' in expr
+
+
+def test_sinonimos_mao_unica_e_sem_duplicar():
+    expr = indice.montar_consulta("desligamento programado")
+    assert '"interrupc"*' in expr and '"programad"*' in expr
+    # termo da norma não expande (mão única): evita ruído
+    assert "falta" not in indice.montar_consulta("interrupção programada")
+    expr2 = indice.montar_consulta("blecaute apagão")
+    assert expr2.count("recomposic") == 1
+
+
+def test_estrategia_lexica_nao_usa_sinonimos():
+    assert "dano" not in indice.montar_consulta("aparelho queimado", usar_sinonimos=False)
+
+
+def test_ligaduras_normalizadas():
+    from seb_normas.texto import limpar
+    assert limpar("ﬁscalização e ﬂuxo") == "fiscalização e fluxo"

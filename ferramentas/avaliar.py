@@ -1,8 +1,9 @@
 """Avaliação da recuperação de documentos (usada no artigo).
 
-Compara a estratégia "simples" (termos literais, sem radicalização nem expansão de siglas)
-com a "completa" (radicalização leve do português + expansão pelo glossário), em nível de
-documento: Recall@k, MRR e latência. Uso:
+Compara as estratégias "simples" (termos literais), "lexica" (radicalização leve do português
++ expansão de siglas), "completa" (lexica + sinônimos do setor) e "completa-dominio" (só os
+sinônimos que não vieram da análise de erros da avaliação), em nível de documento:
+Recall@k, MRR e latência. Uso:
 
     python ferramentas/avaliar.py [saida.md] [--perguntas perguntas_prodist.yaml]
 """
@@ -68,7 +69,15 @@ def main() -> None:
     if not perguntas:
         sys.exit("Nenhum documento de referência indexado. Rode `seb baixar` e `seb indexar`.")
 
-    res = {e: avaliar(perguntas, e) for e in ("simples", "completa")}
+    import os
+    from seb_normas import catalogo
+    res = {e: avaliar(perguntas, e) for e in ("simples", "lexica", "completa")}
+    # variante honesta: só sinônimos de vocabulário do setor (sem os motivados pela avaliação)
+    os.environ["SEB_SINONIMOS_ORIGEM"] = "dominio"
+    catalogo.sinonimos.cache_clear()
+    res["completa-dominio"] = avaliar(perguntas, "completa")
+    del os.environ["SEB_SINONIMOS_ORIGEM"]
+    catalogo.sinonimos.cache_clear()
     docs = documentos()
     linhas = [
         "# Resultados da avaliação de recuperação",
@@ -84,9 +93,10 @@ def main() -> None:
         linhas.append(f"| {e} | {rc[1]:.3f} | {rc[3]:.3f} | {rc[5]:.3f} | {rc[10]:.3f} | {r['mrr']:.3f} | "
                       f"{r['lat_med']:.1f} | {r['lat_p95']:.1f} |")
     linhas += ["", "## Posição do primeiro documento correto por pergunta", "",
-               "| Pergunta | Simples | Completa | Top-3 (completa) |", "|---|---|---|---|"]
-    for (q, p_s, _), (_, p_c, top) in zip(res["simples"]["detalhes"], res["completa"]["detalhes"]):
-        linhas.append(f"| {q} | {p_s or '-'} | {p_c or '-'} | {', '.join(top)} |")
+               "| Pergunta | Simples | Léxica | Completa | Top-3 (completa) |", "|---|---|---|---|---|"]
+    for (q, p_s, _), (_, p_l, _), (_, p_c, top) in zip(res["simples"]["detalhes"], res["lexica"]["detalhes"],
+                                                       res["completa"]["detalhes"]):
+        linhas.append(f"| {q} | {p_s or '-'} | {p_l or '-'} | {p_c or '-'} | {', '.join(top)} |")
     saida = raiz / "avaliacao" / args.saida
     saida.write_text("\n".join(linhas) + "\n", encoding="utf-8")
     print("\n".join(linhas[:8]))

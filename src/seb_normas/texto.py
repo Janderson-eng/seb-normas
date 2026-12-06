@@ -57,7 +57,12 @@ class Trecho:
 _RE_SUMARIO = re.compile(r"(\.\s?){6,}\s*\d{1,4}\s*$|^\s*(\.\s?){10,}\s*$")
 
 
+_LIGADURAS = str.maketrans({"ﬀ": "ff", "ﬁ": "fi", "ﬂ": "fl", "ﬃ": "ffi",
+                             "ﬄ": "ffl", "ﬅ": "st", "ﬆ": "st"})
+
+
 def limpar(texto: str) -> str:
+    texto = texto.translate(_LIGADURAS)
     texto = texto.replace("­", "").replace("\x0c", "\n")
     texto = re.sub(r"(\w)-\n(\w)", r"\1\2", texto)  # hifenização de quebra de linha
     # descarta linhas de sumário ("6.1. Corte direto .......... 8"), que poluem o ranqueamento
@@ -75,7 +80,10 @@ def _eh_titulo_estrutural(linha: str) -> bool:
     """
     s = linha.strip()
     chave = s.split()[0] if s else ""
-    return chave.isupper() or (len(s) <= 40 and not s.endswith((".", ",", ";")))
+    if chave.isupper():
+        return True
+    # em caixa mista, só "Seção 8.1" ou "Seção 8.1 – Título" (sem ponto final)
+    return bool(re.fullmatch(r"\S+\s+[\dIVXLC]+(?:\.\d+)*\s*(?:[–-]\s*.*)?", s)) and not s.endswith((".", ",", ";", ")"))
 
 
 def _rotulo(estrutura: str, item: str) -> str:

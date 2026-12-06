@@ -26,6 +26,17 @@ def extrair(caminho: Path) -> list[tuple[int, str]]:
 
 
 def _pdf(caminho: Path) -> list[tuple[int, str]]:
+    """Usa PyMuPDF quando instalado (extração mais fiel: o pypdf perde a ligadura "ti" em
+    alguns PDFs, como o da REN 1.000/2021); senão, recorre ao pypdf."""
+    try:
+        import pymupdf
+    except ImportError:
+        return _pdf_pypdf(caminho)
+    with pymupdf.open(str(caminho)) as doc:
+        return [(i, pag.get_text()) for i, pag in enumerate(doc, start=1)]
+
+
+def _pdf_pypdf(caminho: Path) -> list[tuple[int, str]]:
     from pypdf import PdfReader
 
     leitor = PdfReader(str(caminho))

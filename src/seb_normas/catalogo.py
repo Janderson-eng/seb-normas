@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import os
+import re
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
@@ -76,6 +78,16 @@ def roteiros() -> list[dict]:
 
 
 @lru_cache(maxsize=1)
+def sinonimos() -> list[dict]:
+    """Grupos de expressões equivalentes (catalogo/sinonimos.yaml)."""
+    if not (config.dir_catalogo() / "sinonimos.yaml").exists():
+        return []
+    grupos = _ler_yaml("sinonimos.yaml")["grupos"]
+    origem = os.environ.get("SEB_SINONIMOS_ORIGEM")  # usado na avaliação: ex. "dominio"
+    return [g for g in grupos if not origem or g.get("origem") == origem]
+
+
+@lru_cache(maxsize=1)
 def fontes() -> dict:
     return _ler_yaml("fontes_dados.yaml")
 
@@ -101,11 +113,12 @@ def filtrar_normas(texto: str = "", orgao: str = "", segmento: str = "", tema: s
 def buscar_glossario(termo: str) -> list[dict]:
     """Busca por sigla exata (prioridade) ou por trecho do nome/definição."""
     alvo = normalizar(termo)
+    padrao = re.compile(r"\b" + re.escape(alvo) + r"\b")  # palavra inteira: "erac" não casa "operacao"
     exatos, parciais = [], []
     for t in glossario():
         if t.get("sigla") and normalizar(t["sigla"]) == alvo:
             exatos.append(t)
-        elif alvo in normalizar(t["nome"]) or alvo in normalizar(t["definicao"]):
+        elif padrao.search(normalizar(t["nome"])) or padrao.search(normalizar(t["definicao"])):
             parciais.append(t)
     return exatos + parciais
 

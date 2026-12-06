@@ -36,10 +36,22 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 ```powershell
-pip install -e ".[dev]"
+pip install -e ".[dev,pdf]"
 ```
 
 (Em Linux/macOS: `source .venv/bin/activate`.) Para o servidor MCP: `pip install -e ".[mcp]"`.
+
+O extra `pdf` instala o PyMuPDF, que extrai o texto dos PDFs com mais fidelidade (sem ele, o `pypdf` perde a ligadura "ti" em alguns arquivos, como o da REN 1.000/2021). O PyMuPDF tem licença AGPL/comercial; sem ele, o seb funciona com o `pypdf`.
+
+### Windows: atalho `seb.cmd` (sem ativar o ambiente)
+
+Se o PowerShell recusar o `Activate.ps1` ("a execução de scripts foi desabilitada neste sistema"), use o atalho da raiz do projeto, que dispensa a ativação:
+
+```powershell
+.\seb buscar "dia crítico"
+```
+
+Funciona com qualquer comando (`.\seb web --abrir`, `.\seb status`...). No Prompt de Comando (cmd), basta `seb ...`. Alternativa: liberar scripts só na janela atual com `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`.
 
 ## Montando o acervo
 
@@ -117,8 +129,9 @@ seb status
 Dicas de busca:
 - Acentos e plural não importam (`interrupcoes` encontra “interrupção”).
 - Siglas do glossário são expandidas (`DEC` também busca “duração equivalente”).
+- Linguagem do dia a dia é traduzida para a da norma pelo catálogo `catalogo/sinonimos.yaml`: “aparelho queimado” busca também “dano elétrico” e “ressarcimento”; “conta de luz”, “fatura”; “placa solar”, “microgeração”; “temporal”, “evento climático”. A expansão é de mão única: termos que já são da norma não são expandidos, para não trazer ruído.
 - Use aspas para frase exata: `seb buscar '"tensão precária"'`.
-- Por padrão todos os termos são exigidos; sem resultado, a busca recorre a “qualquer termo”. Force com `--todos` ou `--ou`.
+- Os resultados com todos os termos vêm primeiro; se forem poucos, a lista é completada com resultados que têm parte dos termos. Force um só modo com `--todos` ou `--ou`.
 - `--bruto` aceita a sintaxe FTS5 diretamente (`NEAR`, `OR`, `NOT`).
 
 ### Dados abertos (ANEEL e ONS)
@@ -185,6 +198,7 @@ catalogo/
   normas.yaml                  PRODIST, RENs, leis, NR-10, dicionários de dados
   ons_procedimentos_rede.yaml  164 submódulos vigentes do ONS (gerado)
   glossario.yaml               siglas e termos com referência normativa
+  sinonimos.yaml               linguagem do dia a dia -> termos da norma
   roteiros.yaml                situações da operação -> normas e consultas
   fontes_dados.yaml            APIs e portais, status de acesso, conjuntos recomendados
 src/seb_normas/                código (CLI, índice, extração, CKAN, web, MCP)
@@ -192,6 +206,7 @@ ferramentas/                   atualização do catálogo do ONS
 acervo/                        documentos baixados e índice (fora do git)
 artigo/                        artigo técnico-científico
 tests/                         testes automatizados
+seb.cmd                        atalho para Windows (dispensa ativar o ambiente)
 ```
 
 ## Mantendo o catálogo atualizado
