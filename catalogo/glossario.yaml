@@ -1,0 +1,276 @@
+# Glossário operacional do Setor Elétrico Brasileiro
+# Definições resumidas, com redação própria, para orientação rápida.
+# A definição oficial está no documento indicado em "ref" (PRODIST Módulo 1 é o glossário oficial
+# da distribuição). Valores numéricos marcados com "conferir" devem ser confirmados na versão vigente.
+# O campo "busca" lista termos usados pela ferramenta para expandir consultas.
+
+termos:
+  # --- Continuidade (PRODIST Módulo 8) ---
+  - sigla: DEC
+    nome: "Duração Equivalente de Interrupção por Unidade Consumidora"
+    definicao: "Tempo médio, em horas, que cada unidade consumidora de um conjunto ficou sem energia no período de apuração, considerando interrupções de longa duração."
+    ref: [prodist-m8]
+    busca: ["duração equivalente", "DEC"]
+  - sigla: FEC
+    nome: "Frequência Equivalente de Interrupção por Unidade Consumidora"
+    definicao: "Número médio de interrupções de longa duração sofridas por unidade consumidora de um conjunto no período de apuração."
+    ref: [prodist-m8]
+    busca: ["frequência equivalente", "FEC"]
+  - sigla: DIC
+    nome: "Duração de Interrupção Individual por Unidade Consumidora ou Ponto de Conexão"
+    definicao: "Soma das durações das interrupções de longa duração de uma unidade consumidora no período. Violações de limite geram compensação ao consumidor."
+    ref: [prodist-m8]
+    busca: ["duração de interrupção individual", "DIC"]
+  - sigla: FIC
+    nome: "Frequência de Interrupção Individual por Unidade Consumidora ou Ponto de Conexão"
+    definicao: "Número de interrupções de longa duração de uma unidade consumidora no período."
+    ref: [prodist-m8]
+    busca: ["frequência de interrupção individual", "FIC"]
+  - sigla: DMIC
+    nome: "Duração Máxima de Interrupção Contínua por Unidade Consumidora ou Ponto de Conexão"
+    definicao: "Maior duração de uma única interrupção de longa duração ocorrida no período de apuração."
+    ref: [prodist-m8]
+    busca: ["duração máxima de interrupção contínua", "DMIC"]
+  - sigla: DICRI
+    nome: "Duração da Interrupção Individual ocorrida em Dia Crítico"
+    definicao: "Duração de cada interrupção de longa duração ocorrida em dia crítico, apurada por unidade consumidora."
+    ref: [prodist-m8]
+    busca: ["dia crítico", "DICRI"]
+  - sigla: ""
+    nome: "Dia crítico"
+    definicao: "Dia em que a quantidade de ocorrências emergenciais em um conjunto supera um limiar estatístico definido no Módulo 8 do PRODIST."
+    ref: [prodist-m8, prodist-m1]
+    busca: ["dia crítico", "ocorrências emergenciais"]
+  - sigla: ""
+    nome: "Interrupção de longa duração"
+    definicao: "Interrupção do fornecimento com duração igual ou superior a 3 minutos; é a que entra no cálculo de DEC, FEC, DIC, FIC e DMIC."
+    ref: [prodist-m1, prodist-m8]
+    busca: ["interrupção de longa duração", "3 minutos"]
+  - sigla: ""
+    nome: "Conjunto de unidades consumidoras"
+    definicao: "Agrupamento de unidades consumidoras (em geral por subestação) usado para apuração e fixação de limites de DEC e FEC."
+    ref: [prodist-m8]
+    busca: ["conjunto de unidades consumidoras", "conjunto elétrico"]
+  - sigla: DGC
+    nome: "Desempenho Global de Continuidade"
+    definicao: "Indicador usado pela ANEEL para comparar distribuidoras, relacionando DEC e FEC apurados com seus limites (base do ranking de continuidade)."
+    ref: [prodist-m8]
+    busca: ["desempenho global de continuidade", "ranking"]
+  - sigla: ""
+    nome: "Compensação por violação de limite de continuidade"
+    definicao: "Valor creditado ao consumidor na fatura quando DIC, FIC, DMIC ou DICRI ultrapassam os limites regulatórios."
+    ref: [prodist-m8]
+    busca: ["compensação", "violação de limite"]
+
+  # --- Atendimento a emergências (PRODIST Módulo 8) ---
+  - sigla: TMP
+    nome: "Tempo Médio de Preparação"
+    definicao: "Tempo médio entre o conhecimento da ocorrência emergencial e a autorização do deslocamento da equipe."
+    ref: [prodist-m8]
+    busca: ["tempo médio de preparação", "TMP"]
+  - sigla: TMD
+    nome: "Tempo Médio de Deslocamento"
+    definicao: "Tempo médio entre a autorização do deslocamento e a chegada da equipe ao local da ocorrência."
+    ref: [prodist-m8]
+    busca: ["tempo médio de deslocamento", "TMD"]
+  - sigla: TME
+    nome: "Tempo Médio de Execução"
+    definicao: "Tempo médio de execução do serviço até o restabelecimento, após a chegada da equipe."
+    ref: [prodist-m8]
+    busca: ["tempo médio de execução", "TME"]
+  - sigla: TMAE
+    nome: "Tempo Médio de Atendimento a Emergências"
+    definicao: "Soma de TMP, TMD e TME: tempo médio total de atendimento das ocorrências emergenciais."
+    ref: [prodist-m8]
+    busca: ["tempo médio de atendimento", "emergências", "TMAE"]
+  - sigla: PNIE
+    nome: "Percentual do Número de Ocorrências Emergenciais com Interrupção de Energia"
+    definicao: "Proporção das ocorrências emergenciais que envolveram interrupção do fornecimento."
+    ref: [prodist-m8]
+    busca: ["ocorrências emergenciais com interrupção", "PNIE"]
+
+  # --- Conformidade de tensão e qualidade do produto (PRODIST Módulo 8) ---
+  - sigla: DRP
+    nome: "Duração Relativa da Transgressão para Tensão Precária"
+    definicao: "Percentual do tempo de medição em que a tensão ficou na faixa precária. Limite regulatório de 3% (conferir)."
+    ref: [prodist-m8]
+    busca: ["tensão precária", "DRP"]
+  - sigla: DRC
+    nome: "Duração Relativa da Transgressão para Tensão Crítica"
+    definicao: "Percentual do tempo de medição em que a tensão ficou na faixa crítica. Limite regulatório de 0,5% (conferir)."
+    ref: [prodist-m8]
+    busca: ["tensão crítica", "DRC"]
+  - sigla: TA
+    nome: "Tensão de Atendimento"
+    definicao: "Tensão no ponto de conexão, classificada em adequada, precária ou crítica conforme faixas de variação em torno da tensão de referência (TR)."
+    ref: [prodist-m8]
+    busca: ["tensão de atendimento", "tensão de referência", "faixa adequada"]
+  - sigla: FP
+    nome: "Fator de Potência"
+    definicao: "Relação entre potência ativa e aparente. O valor de referência é 0,92; abaixo disso há cobrança de excedente de reativos (conferir regras de faturamento na REN 1.000/2021)."
+    ref: [prodist-m8, ren-1000-2021]
+    busca: ["fator de potência", "reativo excedente"]
+  - sigla: DTT
+    nome: "Distorção Harmônica Total de Tensão"
+    definicao: "Indicador de conteúdo harmônico da forma de onda de tensão, com limites por nível de tensão."
+    ref: [prodist-m8]
+    busca: ["distorção harmônica", "harmônicos", "DTT"]
+  - sigla: FD
+    nome: "Fator de Desequilíbrio de Tensão"
+    definicao: "Indicador do desequilíbrio entre as tensões de fase de um sistema trifásico."
+    ref: [prodist-m8]
+    busca: ["desequilíbrio de tensão", "fator de desequilíbrio"]
+  - sigla: Pst
+    nome: "Severidade de Cintilação de Curta Duração"
+    definicao: "Indicador de flutuação de tensão (cintilação/flicker) em janelas de 10 minutos; Plt é o equivalente de longa duração (2 horas)."
+    ref: [prodist-m8]
+    busca: ["flutuação de tensão", "cintilação", "Pst", "Plt"]
+  - sigla: VTCD
+    nome: "Variação de Tensão de Curta Duração"
+    definicao: "Desvio significativo da tensão eficaz por curto intervalo (afundamentos, elevações e interrupções momentâneas)."
+    ref: [prodist-m8]
+    busca: ["variação de tensão de curta duração", "afundamento", "elevação de tensão"]
+
+  # --- Acesso, conexão e uso do sistema ---
+  - sigla: TUSD
+    nome: "Tarifa de Uso do Sistema de Distribuição"
+    definicao: "Tarifa paga pelo uso da rede de distribuição."
+    ref: [proret, ren-1000-2021]
+    busca: ["tarifa de uso do sistema de distribuição", "TUSD"]
+  - sigla: TUST
+    nome: "Tarifa de Uso do Sistema de Transmissão"
+    definicao: "Tarifa paga pelo uso da Rede Básica e demais instalações de transmissão."
+    ref: [proret]
+    busca: ["tarifa de uso do sistema de transmissão", "TUST"]
+  - sigla: MUSD
+    nome: "Montante de Uso do Sistema de Distribuição"
+    definicao: "Potência ativa contratada para uso da rede de distribuição, por posto tarifário."
+    ref: [prodist-m3, ren-1000-2021]
+    busca: ["montante de uso", "MUSD"]
+  - sigla: MUST
+    nome: "Montante de Uso do Sistema de Transmissão"
+    definicao: "Potência contratada para uso do sistema de transmissão (inclusive por distribuidoras junto ao ONS)."
+    ref: [ons-pr-m8]
+    busca: ["montante de uso do sistema de transmissão", "MUST"]
+  - sigla: CUSD
+    nome: "Contrato de Uso do Sistema de Distribuição"
+    definicao: "Contrato que regula o uso da rede de distribuição por um acessante."
+    ref: [prodist-m3, ren-1000-2021]
+    busca: ["contrato de uso do sistema de distribuição", "CUSD"]
+  - sigla: CUST
+    nome: "Contrato de Uso do Sistema de Transmissão"
+    definicao: "Contrato firmado com o ONS para uso da Rede Básica."
+    ref: [ons-pr-m8]
+    busca: ["contrato de uso do sistema de transmissão", "CUST"]
+  - sigla: MMGD
+    nome: "Microgeração e Minigeração Distribuída"
+    definicao: "Centrais geradoras de pequeno porte conectadas na rede de distribuição por meio de unidades consumidoras; limites de potência definidos na Lei 14.300/2022."
+    ref: [lei-14300-2022, ren-1059-2023, ren-1000-2021, prodist-m3]
+    busca: ["microgeração", "minigeração", "geração distribuída", "MMGD"]
+  - sigla: SCEE
+    nome: "Sistema de Compensação de Energia Elétrica"
+    definicao: "Mecanismo em que a energia injetada pela MMGD gera créditos compensados no consumo."
+    ref: [lei-14300-2022, ren-1000-2021]
+    busca: ["sistema de compensação de energia", "créditos de energia", "SCEE"]
+  - sigla: BDGD
+    nome: "Base de Dados Geográfica da Distribuidora"
+    definicao: "Base georreferenciada dos ativos e da topologia da rede enviada à ANEEL (SIG-R)."
+    ref: [prodist-m10, prodist-m6]
+    busca: ["base de dados geográfica", "BDGD", "SIG-R"]
+
+  # --- Sistema e operação (ONS / SIN) ---
+  - sigla: SIN
+    nome: "Sistema Interligado Nacional"
+    definicao: "Conjunto de instalações de geração e transmissão interligadas, coordenado pelo ONS."
+    ref: [lei-9648-1998]
+    busca: ["sistema interligado nacional", "SIN"]
+  - sigla: ""
+    nome: "Rede Básica"
+    definicao: "Instalações de transmissão do SIN em tensão igual ou superior a 230 kV, conforme regulamentação da ANEEL."
+    ref: [ons-pr-m2]
+    busca: ["rede básica", "230 kV"]
+  - sigla: DIT
+    nome: "Demais Instalações de Transmissão"
+    definicao: "Instalações de transmissão que não integram a Rede Básica (em geral abaixo de 230 kV)."
+    ref: [ons-pr-m2]
+    busca: ["demais instalações de transmissão", "DIT"]
+  - sigla: ERAC
+    nome: "Esquema Regional de Alívio de Carga"
+    definicao: "Esquema de corte automático de carga por subfrequência para preservar a integridade do SIN; as distribuidoras implementam os estágios definidos pelo ONS."
+    ref: [ons-pr-m2, ons-pr-m5]
+    busca: ["alívio de carga", "subfrequência", "ERAC"]
+  - sigla: ""
+    nome: "Recomposição do sistema"
+    definicao: "Processo coordenado pelo ONS para restabelecer o SIN após perturbações (fase fluente e coordenada)."
+    ref: [ons-pr-m5]
+    busca: ["recomposição", "restabelecimento", "fase fluente"]
+  - sigla: PMO
+    nome: "Programa Mensal da Operação"
+    definicao: "Planejamento energético mensal, revisado semanalmente, que define despacho e CMO."
+    ref: [ons-pr-m3]
+    busca: ["programa mensal da operação", "PMO"]
+  - sigla: CMO
+    nome: "Custo Marginal de Operação"
+    definicao: "Custo de atender um MWh adicional de carga; base do PLD."
+    ref: [ons-pr-m3]
+    busca: ["custo marginal de operação", "CMO"]
+  - sigla: PLD
+    nome: "Preço de Liquidação das Diferenças"
+    definicao: "Preço calculado pela CCEE para valorar a energia liquidada no mercado de curto prazo."
+    ref: [ccee-procedimentos-comercializacao]
+    busca: ["preço de liquidação das diferenças", "PLD"]
+  - sigla: EAR
+    nome: "Energia Armazenada"
+    definicao: "Energia disponível nos reservatórios das hidrelétricas, em MWmês ou % do máximo."
+    ref: [ons-pr-m3]
+    busca: ["energia armazenada", "EAR", "reservatórios"]
+  - sigla: ENA
+    nome: "Energia Natural Afluente"
+    definicao: "Energia que pode ser gerada a partir das vazões naturais afluentes aos aproveitamentos."
+    ref: [ons-pr-m3]
+    busca: ["energia natural afluente", "ENA"]
+  - sigla: ENS
+    nome: "Energia Não Suprida"
+    definicao: "Energia deixada de atender em razão de interrupções de carga."
+    ref: [ons-pr-m9]
+    busca: ["energia não suprida", "ENS"]
+  - sigla: RAP
+    nome: "Receita Anual Permitida"
+    definicao: "Receita anual autorizada para as transmissoras. Atenção: no contexto de perturbações, RAP também designa o Relatório de Análise de Perturbação do ONS."
+    ref: [proret, ons-pr-m6]
+    busca: ["receita anual permitida", "relatório de análise de perturbação"]
+
+  # --- Segurança ---
+  - sigla: SEP
+    nome: "Sistema Elétrico de Potência"
+    definicao: "Na NR-10, o conjunto de instalações de geração, transmissão e distribuição até a medição, inclusive."
+    ref: [nr-10]
+    busca: ["sistema elétrico de potência", "SEP", "NR-10"]
+
+  - sigla: SEP
+    nome: "Sistema Especial de Proteção"
+    definicao: "No contexto do ONS, esquema automático (corte de geração/carga, abertura de linhas) que preserva o SIN após contingências severas. Não confundir com SEP da NR-10."
+    ref: [ons-sm-7.5-op, ons-pr-m7]
+    busca: ["sistema especial de proteção", "sistemas especiais de proteção"]
+
+  # --- Instituições ---
+  - sigla: ANEEL
+    nome: "Agência Nacional de Energia Elétrica"
+    definicao: "Autarquia que regula e fiscaliza o setor elétrico (Lei 9.427/1996)."
+    ref: [lei-9427-1996]
+    busca: ["ANEEL"]
+  - sigla: ONS
+    nome: "Operador Nacional do Sistema Elétrico"
+    definicao: "Coordena e controla a operação da geração e da transmissão no SIN (Lei 9.648/1998)."
+    ref: [lei-9648-1998, decreto-5081-2004]
+    busca: ["ONS", "operador nacional"]
+  - sigla: CCEE
+    nome: "Câmara de Comercialização de Energia Elétrica"
+    definicao: "Viabiliza a comercialização, contabilização e liquidação de energia (Lei 10.848/2004)."
+    ref: [lei-10848-2004]
+    busca: ["CCEE", "comercialização"]
+  - sigla: EPE
+    nome: "Empresa de Pesquisa Energética"
+    definicao: "Realiza estudos de planejamento energético (Lei 10.847/2004)."
+    ref: [lei-10847-2004]
+    busca: ["EPE", "planejamento energético"]

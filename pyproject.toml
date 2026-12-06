@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seb-normas"
+version = "0.1.0"
+description = "Acervo pesquisável de normas, procedimentos e dados abertos do Setor Elétrico Brasileiro (PRODIST, REN ANEEL, Procedimentos de Rede ONS)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Janderson Derick Nobre Bernardo" }]
+keywords = ["ANEEL", "ONS", "PRODIST", "setor elétrico", "regulação", "distribuição", "busca"]
+dependencies = [
+    "pypdf>=4.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+seb = "seb_normas.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+seb_normas = ["web/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,456 @@
+# Catálogo curado de normas e procedimentos do Setor Elétrico Brasileiro (SEB)
+# ---------------------------------------------------------------------------
+# Cada entrada descreve UM documento normativo. Campos:
+#   id           identificador estável usado pelas ferramentas (minúsculas, sem espaço)
+#   titulo       título usual
+#   orgao        órgão emissor (ANEEL, ONS, CCEE, MME, Presidência, MTE...)
+#   tipo         lei | decreto | resolucao-normativa | procedimento | norma-regulamentadora
+#   segmentos    distribuicao | transmissao | geracao | comercializacao | transversal
+#   temas        palavras-chave para filtragem
+#   ato          ato que aprovou/alterou a versão catalogada
+#   versao       versão/revisão quando aplicável
+#   pagina       página oficial (para conferência humana)
+#   url          arquivo para download automático (PDF ou HTML). Pode estar ausente.
+#   verificar    true quando a versão/URL deve ser conferida antes de uso formal
+#   notas        observações livres
+#
+# AVISO: este catálogo é um ponto de partida. A versão oficial e vigente é
+# sempre a publicada pelo órgão emissor (DOU / site oficial). Confira a página
+# oficial antes de citar um documento em ato formal.
+# Última conferência das URLs do PRODIST: 2026-12-06 (página oficial da ANEEL).
+
+prodist:
+  # Fonte: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+  # Os PDFs vigentes ficam no GitLab público da ANEEL (git.aneel.gov.br/publico/centralconteudo).
+  - id: prodist-m1
+    titulo: "PRODIST Módulo 1 - Glossário de Termos Técnicos do PRODIST"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao]
+    temas: [glossario, definicoes]
+    ato: "REN 1.137/2025"
+    versao: "12"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo01
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo01/aren20251137_Prodist_modulo_1_v12.pdf
+  - id: prodist-m2
+    titulo: "PRODIST Módulo 2 - Planejamento da Expansão do Sistema de Distribuição"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao]
+    temas: [planejamento, expansao, pdd, previsao-de-demanda]
+    ato: "REN 956/2021"
+    versao: "8"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo02
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo02/aren2021956_Prodist_modulo_2_v8.pdf
+  - id: prodist-m3
+    titulo: "PRODIST Módulo 3 - Conexão ao Sistema de Distribuição de Energia Elétrica"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao, geracao]
+    temas: [conexao, acesso, mmgd, geracao-distribuida, parecer-de-acesso]
+    ato: "REN 956/2021"
+    versao: "9"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo03
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo03/aren2021956_Prodist_modulo_3_v9.pdf
+  - id: prodist-m4
+    titulo: "PRODIST Módulo 4 - Procedimentos Operativos do Sistema de Distribuição"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao]
+    temas: [operacao, centro-de-operacao, manobras, intervencoes, contingencia, eventos-climaticos]
+    ato: "REN 1.137/2025"
+    versao: "3"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo04
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo04/aren20251137_Prodist_modulo_4_v3.pdf
+  - id: prodist-m5
+    titulo: "PRODIST Módulo 5 - Sistemas de Medição e Procedimentos de Leitura"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao, comercializacao]
+    temas: [medicao, leitura, smf]
+    ato: "REN 956/2021"
+    versao: "7"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo05
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo05/aren2021956_Prodist_modulo_5_v7.pdf
+  - id: prodist-m6
+    titulo: "PRODIST Módulo 6 - Informações Requeridas e Obrigações"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao]
+    temas: [informacoes, obrigacoes, envio-de-dados, bdgd, eventos-climaticos]
+    ato: "REN 1.137/2025"
+    versao: "17"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo06
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo06/aren20251137_Prodist_modulo_6_v17.pdf
+  - id: prodist-m7
+    titulo: "PRODIST Módulo 7 - Cálculo de Perdas na Distribuição"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao]
+    temas: [perdas-tecnicas, perdas-nao-tecnicas]
+    ato: "REN 956/2021"
+    versao: "6"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo07
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo07/aren2021956_Prodist_modulo_7_v6.pdf
+  - id: prodist-m8
+    titulo: "PRODIST Módulo 8 - Qualidade do Fornecimento de Energia Elétrica"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao]
+    temas: [qualidade, continuidade, dec, fec, dic, fic, dmic, dicri, tensao, harmonicos, compensacao, emergencias]
+    ato: "REN 1.137/2025"
+    versao: "14"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo08
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo08/aren20251137_Prodist_modulo_8_v14.pdf
+  - id: prodist-m9
+    titulo: "PRODIST Módulo 9 - Ressarcimento de Danos Elétricos"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao]
+    temas: [ressarcimento, danos-eletricos, pid]
+    ato: "REN 956/2021"
+    versao: "2"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo09
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo09/aren2021956_Prodist_modulo_9_v2.pdf
+  - id: prodist-m10
+    titulo: "PRODIST Módulo 10 - Sistema de Informação Geográfica Regulatório"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao]
+    temas: [sig-r, bdgd, ativos, geografico]
+    ato: "REN 956/2021"
+    versao: "4"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo10
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo10/aren2021956_Prodist_modulo_10_v4.pdf
+  - id: prodist-m11
+    titulo: "PRODIST Módulo 11 - Fatura de Energia Elétrica e Informações Suplementares"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao, comercializacao]
+    temas: [fatura, conta-de-luz, informacoes-suplementares]
+    ato: "REN 956/2021"
+    versao: "2"
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    historico: https://git.aneel.gov.br/publico/centralconteudo/-/tree/main/procreg/prodist/modulo11
+    url: https://git.aneel.gov.br/publico/centralconteudo/-/raw/main/procreg/prodist/modulo11/aren2021956_Prodist_modulo_11_v2.pdf
+
+resolucoes_aneel:
+  # A biblioteca da ANEEL (www2.aneel.gov.br/cedoc) bloqueia clientes automatizados (HTTP 403);
+  # baixe pelo navegador e use `seb importar` (ver README).
+  - id: ren-1000-2021
+    titulo: "REN ANEEL 1.000/2021 - Regras de Prestação do Serviço Público de Distribuição de Energia Elétrica"
+    orgao: ANEEL
+    tipo: resolucao-normativa
+    segmentos: [distribuicao]
+    temas: [direitos-e-deveres, ligacao, religacao, suspensao, faturamento, atendimento, prazos, mmgd]
+    pagina: https://biblioteca.aneel.gov.br/
+    url: https://www2.aneel.gov.br/cedoc/ren20211000.pdf
+    notas: "Texto compilado sofre alterações frequentes; confira a versão compilada mais recente."
+  - id: ren-956-2021
+    titulo: "REN ANEEL 956/2021 - Estabelece os Procedimentos de Distribuição (PRODIST)"
+    orgao: ANEEL
+    tipo: resolucao-normativa
+    segmentos: [distribuicao]
+    temas: [prodist]
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist
+    url: https://www2.aneel.gov.br/cedoc/ren2021956.pdf
+  - id: ren-1137-2025
+    titulo: "REN ANEEL 1.137/2025 - Poda de vegetação e comunicação em eventos climáticos severos (altera PRODIST Módulos 1, 4, 6 e 8)"
+    orgao: ANEEL
+    tipo: resolucao-normativa
+    segmentos: [distribuicao]
+    temas: [eventos-climaticos, poda, comunicacao, emergencias, plano-de-contingencia]
+    pagina: https://www.gov.br/aneel/pt-br/acesso-a-informacao/perguntas-frequentes/faq-resolucao-normativa-no-1-137-2025/
+    url: https://www2.aneel.gov.br/cedoc/ren20251137.pdf
+    verificar: true
+    notas: "Segundo o FAQ oficial, as apurações consideram eventos a partir de 1/1/2026."
+  - id: ren-903-2020
+    titulo: "REN ANEEL 903/2020 - Aprova a nova estrutura dos Procedimentos de Rede do ONS"
+    orgao: ANEEL
+    tipo: resolucao-normativa
+    segmentos: [transmissao, geracao]
+    temas: [procedimentos-de-rede, ons]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/o-que-sao
+    url: https://www2.aneel.gov.br/cedoc/ren2020903.pdf
+  - id: ren-1059-2023
+    titulo: "REN ANEEL 1.059/2023 - Aprimoramento das regras de micro e minigeração distribuída (Lei 14.300/2022)"
+    orgao: ANEEL
+    tipo: resolucao-normativa
+    segmentos: [distribuicao, geracao]
+    temas: [mmgd, geracao-distribuida, compensacao-de-energia]
+    pagina: https://biblioteca.aneel.gov.br/
+    url: https://www2.aneel.gov.br/cedoc/ren20231059.pdf
+    verificar: true
+  - id: ren-846-2019
+    titulo: "REN ANEEL 846/2019 - Procedimentos, parâmetros e critérios para imposição de penalidades"
+    orgao: ANEEL
+    tipo: resolucao-normativa
+    segmentos: [transversal]
+    temas: [fiscalizacao, penalidades, auto-de-infracao]
+    pagina: https://biblioteca.aneel.gov.br/
+    url: https://www2.aneel.gov.br/cedoc/ren2019846.pdf
+    verificar: true
+
+procedimentos_regulatorios_aneel:
+  - id: proret
+    titulo: "PRORET - Procedimentos de Regulação Tarifária"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao, transmissao]
+    temas: [tarifas, revisao-tarifaria, reajuste]
+    pagina: https://www.gov.br/aneel/pt-br/assuntos/tarifas/regulacao-tarifaria-proret
+  - id: propee
+    titulo: "PROPEE - Procedimentos do Programa de Eficiência Energética"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [distribuicao]
+    temas: [eficiencia-energetica]
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios
+  - id: propdi
+    titulo: "PROPDI - Procedimentos do Programa de Pesquisa, Desenvolvimento e Inovação"
+    orgao: ANEEL
+    tipo: procedimento
+    segmentos: [transversal]
+    temas: [pdi, pesquisa]
+    pagina: https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios
+    verificar: true
+
+procedimentos_de_rede_ons:
+  # Estrutura aprovada pela REN ANEEL 903/2020 (9 módulos por macroprocesso).
+  # Os submódulos vigentes são consultados em:
+  # https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-pr-m1
+    titulo: "Procedimentos de Rede ONS Módulo 1 - Relacionamento com os Agentes"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, geracao, distribuicao]
+    temas: [agentes, relacionamento]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-pr-m2
+    titulo: "Procedimentos de Rede ONS Módulo 2 - Critérios e Requisitos"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, geracao, distribuicao]
+    temas: [requisitos-tecnicos, protecao, criterios]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-pr-m3
+    titulo: "Procedimentos de Rede ONS Módulo 3 - Planejamento da Operação"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, geracao]
+    temas: [planejamento-da-operacao, pmo, pen]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-pr-m4
+    titulo: "Procedimentos de Rede ONS Módulo 4 - Programação da Operação"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, geracao]
+    temas: [programacao, intervencoes, pdp]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-pr-m5
+    titulo: "Procedimentos de Rede ONS Módulo 5 - Operação do Sistema"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, geracao, distribuicao]
+    temas: [operacao-em-tempo-real, recomposicao, controle-de-frequencia, controle-de-tensao]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-pr-m6
+    titulo: "Procedimentos de Rede ONS Módulo 6 - Avaliação da Operação"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, geracao]
+    temas: [analise-de-perturbacoes, rap, avaliacao]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-pr-m7
+    titulo: "Procedimentos de Rede ONS Módulo 7 - Integração de Instalações"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, geracao]
+    temas: [integracao, acesso-a-rede-basica, comissionamento]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-pr-m8
+    titulo: "Procedimentos de Rede ONS Módulo 8 - Administração dos Contratos e Contabilização Financeira"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, comercializacao]
+    temas: [cust, ccd, contratos, encargos]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-pr-m9
+    titulo: "Procedimentos de Rede ONS Módulo 9 - Indicadores"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, geracao]
+    temas: [indicadores, desempenho, disponibilidade]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  - id: ons-mpo
+    titulo: "Manual de Procedimentos da Operação (MPO) - ONS"
+    orgao: ONS
+    tipo: procedimento
+    segmentos: [transmissao, geracao]
+    temas: [instrucoes-de-operacao, operacao-em-tempo-real]
+    pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/mpo
+    verificar: true
+
+comercializacao_ccee:
+  - id: ccee-procedimentos-comercializacao
+    titulo: "Procedimentos de Comercialização (PdC) e Regras de Comercialização - CCEE"
+    orgao: CCEE
+    tipo: procedimento
+    segmentos: [comercializacao, geracao]
+    temas: [mercado, contabilizacao, liquidacao, medicao]
+    pagina: https://www.ccee.org.br/web/guest/acervo-ccee
+    verificar: true
+
+legislacao:
+  # Textos compilados do Planalto (HTML), baixáveis pelo `seb baixar`.
+  - id: lei-8987-1995
+    titulo: "Lei 8.987/1995 - Regime de concessão e permissão de serviços públicos"
+    orgao: Presidência
+    tipo: lei
+    segmentos: [transversal]
+    temas: [concessao, servico-adequado]
+    url: https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm
+  - id: lei-9427-1996
+    titulo: "Lei 9.427/1996 - Institui a ANEEL e disciplina o regime das concessões de energia elétrica"
+    orgao: Presidência
+    tipo: lei
+    segmentos: [transversal]
+    temas: [aneel, concessao, regulacao]
+    url: https://www.planalto.gov.br/ccivil_03/leis/l9427cons.htm
+  - id: lei-9648-1998
+    titulo: "Lei 9.648/1998 - Reestruturação do setor; cria o ONS"
+    orgao: Presidência
+    tipo: lei
+    segmentos: [transversal]
+    temas: [ons, reestruturacao]
+    url: https://www.planalto.gov.br/ccivil_03/leis/l9648cons.htm
+  - id: lei-10848-2004
+    titulo: "Lei 10.848/2004 - Comercialização de energia elétrica; cria a CCEE"
+    orgao: Presidência
+    tipo: lei
+    segmentos: [comercializacao, geracao, distribuicao]
+    temas: [comercializacao, leiloes, ccee]
+    url: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.848.htm
+  - id: lei-10847-2004
+    titulo: "Lei 10.847/2004 - Cria a Empresa de Pesquisa Energética (EPE)"
+    orgao: Presidência
+    tipo: lei
+    segmentos: [transversal]
+    temas: [epe, planejamento]
+    url: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.847.htm
+  - id: lei-12783-2013
+    titulo: "Lei 12.783/2013 - Prorrogação de concessões de geração, transmissão e distribuição"
+    orgao: Presidência
+    tipo: lei
+    segmentos: [transversal]
+    temas: [concessao, prorrogacao]
+    url: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12783.htm
+  - id: lei-14300-2022
+    titulo: "Lei 14.300/2022 - Marco legal da microgeração e minigeração distribuída"
+    orgao: Presidência
+    tipo: lei
+    segmentos: [distribuicao, geracao]
+    temas: [mmgd, geracao-distribuida, scee]
+    url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+  - id: decreto-2335-1997
+    titulo: "Decreto 2.335/1997 - Constitui a ANEEL e aprova sua estrutura regimental"
+    orgao: Presidência
+    tipo: decreto
+    segmentos: [transversal]
+    temas: [aneel]
+    url: https://www.planalto.gov.br/ccivil_03/decreto/d2335.htm
+  - id: decreto-5081-2004
+    titulo: "Decreto 5.081/2004 - Regulamenta a atuação do ONS"
+    orgao: Presidência
+    tipo: decreto
+    segmentos: [transmissao, geracao]
+    temas: [ons]
+    url: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5081.htm
+  - id: decreto-5163-2004
+    titulo: "Decreto 5.163/2004 - Regulamenta a comercialização de energia elétrica"
+    orgao: Presidência
+    tipo: decreto
+    segmentos: [comercializacao, distribuicao, geracao]
+    temas: [comercializacao, leiloes, contratacao]
+    url: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5163.htm
+
+dicionarios_dados_aneel:
+  # Dicionários de dados do Portal de Dados Abertos da ANEEL (download automático liberado).
+  # Explicam campos, códigos e regras de apuração dos indicadores publicados.
+  - id: dd-aneel-continuidade
+    titulo: "Dicionário de dados ANEEL - Indicadores de Continuidade (DEC/FEC)"
+    orgao: ANEEL
+    tipo: dicionario-de-dados
+    segmentos: [distribuicao]
+    temas: [continuidade, dec, fec, dados-abertos]
+    pagina: https://dadosabertos.aneel.gov.br/dataset/indicadores-coletivos-de-continuidade-dec-e-fec
+    url: https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7/resource/5d91171a-eb4e-4f66-8418-2833567123ae/download/dm-indicadores-continuidade.pdf
+  - id: dd-aneel-compensacao-continuidade
+    titulo: "Dicionário de dados ANEEL - Compensação por violação de continuidade"
+    orgao: ANEEL
+    tipo: dicionario-de-dados
+    segmentos: [distribuicao]
+    temas: [compensacao, dic, fic, dmic, dicri, dados-abertos]
+    pagina: https://dadosabertos.aneel.gov.br/dataset/indicadores-coletivos-de-continuidade-dec-e-fec
+    url: https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7/resource/a8304626-380e-4915-b398-3e47bc4d84c1/download/dm-indicadores-compensacao-continuidade.pdf
+  - id: dd-aneel-atendimento-emergencial
+    titulo: "Dicionário de dados ANEEL - Atendimento às Ocorrências Emergenciais"
+    orgao: ANEEL
+    tipo: dicionario-de-dados
+    segmentos: [distribuicao]
+    temas: [emergencias, tmp, tmd, tme, tmae, dados-abertos]
+    pagina: https://dadosabertos.aneel.gov.br/dataset/atendimento-ocorrencias-emergenciais
+    url: https://dadosabertos.aneel.gov.br/dataset/dcdff65d-d173-4d2e-a3b9-84eec7702f06/resource/9f42b1e5-ceaf-413d-85bc-0eb3a25a39d6/download/dm-atendimento-as-ocorrencias-emergenciais.pdf
+  - id: dd-aneel-interrupcoes
+    titulo: "Dicionário de dados ANEEL - Interrupções de Energia Elétrica nas Redes de Distribuição (a partir de jan/2026)"
+    orgao: ANEEL
+    tipo: dicionario-de-dados
+    segmentos: [distribuicao]
+    temas: [interrupcoes, causas, dados-abertos]
+    pagina: https://dadosabertos.aneel.gov.br/dataset/interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao
+    url: https://dadosabertos.aneel.gov.br/dataset/ccb25653-f07b-4f28-84c2-62a89d1f5a56/resource/6e5611de-948d-4473-b309-520d7523b762/download/dm-interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao.pdf
+  - id: dd-aneel-ocorrencias-emergenciais
+    titulo: "Dicionário de dados ANEEL - Ocorrências Emergenciais nas Redes de Distribuição (a partir de jan/2026)"
+    orgao: ANEEL
+    tipo: dicionario-de-dados
+    segmentos: [distribuicao]
+    temas: [emergencias, ocorrencias, dados-abertos]
+    pagina: https://dadosabertos.aneel.gov.br/dataset/ocorrencias-emergenciais-nas-redes-de-distribuicao
+    url: https://dadosabertos.aneel.gov.br/dataset/ced06b4c-45a5-4cae-8a7e-f576ffc3b412/resource/00ddb056-c4fd-4fad-8cce-0807c527c8ee/download/dm-ocorrencias-emergenciais-nas-redes-de-distribuicao.pdf
+  - id: dd-aneel-conformidade-tensao
+    titulo: "Dicionário de dados ANEEL - Conformidade de Nível de Tensão (DRP/DRC)"
+    orgao: ANEEL
+    tipo: dicionario-de-dados
+    segmentos: [distribuicao]
+    temas: [tensao, drp, drc, dados-abertos]
+    pagina: https://dadosabertos.aneel.gov.br/dataset/indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente
+    url: https://dadosabertos.aneel.gov.br/dataset/51f2d7ea-3171-4d22-9115-3384113d01df/resource/84a172fb-f08b-420c-8885-6834d7c6c551/download/dm-indicadores-de-conformidade-de-nivel-de-tensao.pdf
+  - id: dd-aneel-situacao-emergencia
+    titulo: "Dicionário de dados ANEEL - Evento Situação de Emergência"
+    orgao: ANEEL
+    tipo: dicionario-de-dados
+    segmentos: [distribuicao]
+    temas: [situacao-de-emergencia, eventos-climaticos, dados-abertos]
+    pagina: https://dadosabertos.aneel.gov.br/dataset/evento-situacao-de-emergencia
+    url: https://dadosabertos.aneel.gov.br/dataset/4788a5ec-3ce2-476d-b72a-337562e0d02d/resource/536164bb-9400-4fa7-b3c4-71c8c5fb2865/download/dm-evento-situacao-emergencia.pdf
+
+seguranca_trabalho:
+  - id: nr-10
+    titulo: "NR-10 - Segurança em Instalações e Serviços em Eletricidade"
+    orgao: MTE
+    tipo: norma-regulamentadora
+    segmentos: [transversal]
+    temas: [seguranca, eletricidade, sep, desenergizacao]
+    pagina: https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes
+    verificar: true
+    notas: "Normas ABNT (NBR 5410, NBR 14039, NBR 5422 etc.) são protegidas por direitos autorais e não são redistribuídas; importe cópias licenciadas em acervo/internos."

@@ -1,0 +1,2724 @@
+# Submódulos VIGENTES dos Procedimentos de Rede do ONS (estrutura da REN ANEEL 903/2020).
+# Gerado por ferramentas/gerar_catalogo_ons.py em 2026-12-06 a partir de
+# https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+# Sufixos: OP=Operacional, RS=Responsabilidades, PR=Procedimental, DF=Definição, CR=Critérios, MT=Metodologia, RQ=Requisitos, IN=Indicadores
+# Confira a vigência na página oficial antes de uso formal.
+
+ons_submodulos:
+- id: ons-sm-1.1-op
+  titulo: Submódulo 1.1-OP - Elaboração e manutenção do Manual de Procedimentos da Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-1
+  - operacional
+  ato: Procedimentos de Rede - Módulo 1 (Relacionamento com os Agentes)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%201.1-OP_2020.12.pdf
+- id: ons-sm-1.1-rs
+  titulo: Submódulo 1.1-RS - Elaboração e manutenção do Manual de Procedimentos da Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-1
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 1 (Relacionamento com os Agentes)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%201.1-RS_2026.04.pdf
+- id: ons-sm-1.2-pr
+  titulo: Submódulo 1.2-PR - Glossário dos Procedimentos de Rede
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-1
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 1 (Relacionamento com os Agentes)
+  versao: '2025.02'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%201.2-PR_2025.02.pdf
+- id: ons-sm-1.3-pr
+  titulo: Submódulo 1.3-PR - Identificação, Tratamento das não conformidades e Procedimento de Impugnação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-1
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 1 (Relacionamento com os Agentes)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%201.3-PR_2026.04.pdf
+- id: ons-sm-1.3-rs
+  titulo: Submódulo 1.3-RS - Identificação, Tratamento das não conformidades e Procedimento de Impugnação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-1
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 1 (Relacionamento com os Agentes)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%201.3-RS_2026.04.pdf
+- id: ons-sm-2.1-df
+  titulo: Submódulo 2.1-DF - Definição das redes do Sistema Interligado Nacional
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - definição
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2024.07'
+  vigencia: 31/07/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.1-DF_2024.07.pdf
+- id: ons-sm-2.2-df
+  titulo: Submódulo 2.2-DF - Definição das instalações estratégicas
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - definição
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2025.02'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.2-DF_2025.02.pdf
+- id: ons-sm-2.3-cr
+  titulo: Submódulo 2.3-CR - Premissas, critérios e metodologia para estudos elétricos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - critérios
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.3-CR_2026.04.pdf
+- id: ons-sm-2.3-mt
+  titulo: Submódulo 2.3-MT - Premissas, critérios e metodologia para estudos elétricos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - metodologia
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.3-MT_2026.04.pdf
+- id: ons-sm-2.4-cr
+  titulo: Submódulo 2.4-CR - Premissas, critérios e metodologias para estudos energéticos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - critérios
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2024.12'
+  vigencia: 18/12/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.4-CR_2024.12.pdf
+- id: ons-sm-2.4-op
+  titulo: Submódulo 2.4-OP - Premissas, critérios e metodologias para estudos energéticos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - operacional
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2025.03'
+  vigencia: 24/03/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.4-OP_2025.03.pdf
+- id: ons-sm-2.5-cr
+  titulo: Submódulo 2.5-CR - Critérios para Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - critérios
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.5-CR_2025.02.pdf
+- id: ons-sm-2.6-rq
+  titulo: Submódulo 2.6-RQ - Requisitos mínimos para subestações e seus equipamentos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2022.08'
+  vigencia: 15/08/2022
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.6-RQ_2022.08.pdf
+- id: ons-sm-2.7-rq
+  titulo: Submódulo 2.7-RQ - Requisitos mínimos para linhas de transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.7-RQ_2026.04.pdf
+- id: ons-sm-2.8-rq
+  titulo: Submódulo 2.8-RQ - Requisitos mínimos para elos em corrente contínua
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2021.08'
+  vigencia: 16/09/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.8-RQ_2021.08.docx_6164087f-f9a5-49fc-ad9c-33334eff7f06.pdf
+- id: ons-sm-2.9-rq
+  titulo: Submódulo 2.9-RQ - Requisitos mínimos de qualidade de energia elétrica
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.9-RQ_2026.04.pdf
+- id: ons-sm-2.10-rq
+  titulo: Submódulo 2.10-RQ - Requisitos técnicos mínimos para a conexão às instalações de transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.10-RQ_2025.02.pdf
+- id: ons-sm-2.11-rq
+  titulo: Submódulo 2.11-RQ - Requisitos mínimos para os sistemas de proteção, de registro de perturbações e de teleproteção
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2024.05'
+  vigencia: 31/05/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.11-RQ_2024.05.pdf
+- id: ons-sm-2.12-rq
+  titulo: Submódulo 2.12-RQ - Requisitos mínimos de supervisão e controle para a operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.12-RQ_2026.04.pdf
+- id: ons-sm-2.13-rq
+  titulo: Submódulo 2.13-RQ - Requisitos mínimos para Sistemas de Medição Sincronizada de Fasores
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.13-RQ_2020.12.pdf
+- id: ons-sm-2.14-rq
+  titulo: Submódulo 2.14-RQ - Requisitos mínimos para o Sistema de Medição para Faturamento
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2022.11'
+  vigencia: 01/01/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.14-RQ_2022.11.pdf
+- id: ons-sm-2.15-rq
+  titulo: Submódulo 2.15-RQ - Requisitos mínimos para telecomunicações
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2025.02'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.15-RQ_2025.02.pdf
+- id: ons-sm-2.16-rq
+  titulo: Submódulo 2.16-RQ - Requisitos operacionais para centros de operação e instalações da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-2
+  - requisitos
+  ato: Procedimentos de Rede - Módulo 2 (Critérios e Requisitos)
+  versao: '2025.02'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%202.16-RQ_2025.02.pdf
+- id: ons-sm-3.1-pr
+  titulo: Submódulo 3.1-PR - Planejamento da operação elétrica de médio prazo
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.1-PR_2025.02.pdf
+- id: ons-sm-3.1-rs
+  titulo: Submódulo 3.1-RS - Planejamento da operação elétrica de médio prazo
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2024.07'
+  vigencia: 31/07/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.1-RS_2024.07.pdf
+- id: ons-sm-3.2-pr
+  titulo: Submódulo 3.2-PR - Modernização de instalações
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2023.01'
+  vigencia: 31/12/2022
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/S%C3%BAbmodulo%203.2-PR_2023.01.pdf
+- id: ons-sm-3.2-rs
+  titulo: Submódulo 3.2-RS - Modernização de instalações
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2023.01'
+  vigencia: 31/12/2022
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/S%C3%BAbmodulo%203.2-RS_2023.01.pdf
+- id: ons-sm-3.3-pr
+  titulo: Submódulo 3.3-PR - Planejamento da operação energética de médio prazo
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2024.10'
+  vigencia: 29/10/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.3-PR_2024.10.pdf
+- id: ons-sm-3.3-rs
+  titulo: Submódulo 3.3-RS - Planejamento da operação energética de médio prazo
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2024.10'
+  vigencia: 29/10/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.3-RS_2024.10.pdf
+- id: ons-sm-3.4-op
+  titulo: Submódulo 3.4-OP - Planejamento da operação elétrica com horizonte quadrimestral
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - operacional
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.4-OP_2020.12.pdf
+- id: ons-sm-3.4-rs
+  titulo: Submódulo 3.4-RS - Planejamento da operação elétrica com horizonte quadrimestral
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2024.07'
+  vigencia: 31/07/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.4-RS_2024.07.pdf
+- id: ons-sm-3.5-op
+  titulo: Submódulo 3.5-OP - Consolidação da previsão de carga para planejamento da operação eletroenergética
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - operacional
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2023.11'
+  vigencia: 22/11/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.5-OP_2023.11.pdf
+- id: ons-sm-3.5-rs
+  titulo: Submódulo 3.5-RS - Consolidação da previsão de carga para planejamento da operação eletroenergética
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2021.08'
+  vigencia: 16/09/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.5-RS_2021.08.docx_379d5986-d9fb-4fb2-8051-7eb4065a0fac.pdf
+- id: ons-sm-3.6-op
+  titulo: Submódulo 3.6-OP - Estimativa do montante financeiro com Encargos de Serviços do Sistema
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - operacional
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.6-OP_2020.12.pdf
+- id: ons-sm-3.6-rs
+  titulo: Submódulo 3.6-RS - Estimativa do montante financeiro com Encargos de Serviços do Sistema
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.6-RS_2020.12.pdf
+- id: ons-sm-3.7-op
+  titulo: Submódulo 3.7-OP - Planejamento anual de prevenção de cheias
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - operacional
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.7-OP_2020.12.pdf
+- id: ons-sm-3.7-rs
+  titulo: Submódulo 3.7-RS - Planejamento anual de prevenção de cheias
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.7-RS_2020.12.pdf
+- id: ons-sm-3.8-pr
+  titulo: Submódulo 3.8-PR - Atualização de dados técnicos dos aproveitamentos hidroelétricos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.8-PR_2020.12.pdf
+- id: ons-sm-3.8-rs
+  titulo: Submódulo 3.8-RS - Atualização de dados técnicos dos aproveitamentos hidroelétricos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.8-RS_2020.12.pdf
+- id: ons-sm-3.9-op
+  titulo: Submódulo 3.9-OP - Validação de dados e modelos de componentes para estudos elétricos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - operacional
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.9-OP_2020.12.pdf
+- id: ons-sm-3.9-rs
+  titulo: Submódulo 3.9-RS - Validação de dados e modelos de componentes para estudos elétricos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.9-RS_2020.12.pdf
+- id: ons-sm-3.10-op
+  titulo: Submódulo 3.10-OP - Estudos para segurança operacional elétrica
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - operacional
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2023.06'
+  vigencia: 19/06/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/S%C3%BAbmodulo%203.10-OP_2023.06.pdf
+- id: ons-sm-3.10-rs
+  titulo: Submódulo 3.10-RS - Estudos para segurança operacional elétrica
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.10-RS_2021.06.pdf
+- id: ons-sm-3.11-op
+  titulo: Submódulo 3.11-OP - Análise técnica dos serviços ancilares de suporte de reativos, controle secundário de frequência e autorrestabelecimento integral
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - operacional
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.11-OP_2025.02.pdf
+- id: ons-sm-3.11-rs
+  titulo: Submódulo 3.11-RS - Análise técnica dos serviços ancilares de suporte de reativos, controle secundário de frequência e autorrestabelecimento integral
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.11-RS_2025.02.pdf
+- id: ons-sm-3.12-op
+  titulo: Submódulo 3.12-OP - Estudos de curto-circuito
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - operacional
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2021.08'
+  vigencia: 16/09/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.12-OP_2021.08.docx_ca2bbc82-02ab-472b-aad7-1bf46888db39.pdf
+- id: ons-sm-3.12-rs
+  titulo: Submódulo 3.12-RS - Estudos de curto-circuito
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-3
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 3 (Planejamento da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%203.12-RS_2020.12.pdf
+- id: ons-sm-4.1-op
+  titulo: Submódulo 4.1-OP - Planejamento da operação elétrica com horizonte mensal
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - operacional
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2024.04'
+  vigencia: 31/07/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.1-OP_2024.04.pdf
+- id: ons-sm-4.1-rs
+  titulo: Submódulo 4.1-RS - Planejamento da operação elétrica com horizonte mensal
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2024.07'
+  vigencia: 31/07/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.1-RS_2024.07.pdf
+- id: ons-sm-4.2-pr
+  titulo: Submódulo 4.2-PR - Programação de intervenções em instalações da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2023.12'
+  vigencia: 04/12/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.2-PR_2023.12.pdf
+- id: ons-sm-4.2-rs
+  titulo: Submódulo 4.2-RS - Programação de intervenções em instalações da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2024.07'
+  vigencia: 31/07/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.2-RS_2024.07.pdf
+- id: ons-sm-4.3-pr
+  titulo: Submódulo 4.3-PR - Programação mensal da operação energética
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2024.10'
+  vigencia: 29/10/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.3-PR_2024.10.pdf
+- id: ons-sm-4.3-rs
+  titulo: Submódulo 4.3-RS - Programação mensal da operação energética
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2024.10'
+  vigencia: 29/10/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.3-RS_2024.10.pdf
+- id: ons-sm-4.4-op
+  titulo: Submódulo 4.4-OP - Consolidação da previsão de carga para programação eletroenergética
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - operacional
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2023.11'
+  vigencia: 22/11/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.4-OP_2023.11.pdf
+- id: ons-sm-4.4-rs
+  titulo: Submódulo 4.4-RS - Consolidação da previsão de carga para programação eletroenergética
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2023.12'
+  vigencia: 04/12/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.4-RS_2023.12.pdf
+- id: ons-sm-4.5-pr
+  titulo: Submódulo 4.5-PR - Programação Diária da Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.5-PR_2025.02.pdf
+- id: ons-sm-4.5-rs
+  titulo: Submódulo 4.5-RS - Programação Diária da Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2024.10'
+  vigencia: 29/10/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.5-RS_2024.10.pdf
+- id: ons-sm-4.6-pr
+  titulo: Submódulo 4.6-PR - Análise e tratamento dos dados hidroenergéticos e previsão e geração de cenários de vazões
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2024.10'
+  vigencia: 29/10/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.6-PR_2024.10.pdf
+- id: ons-sm-4.6-rs
+  titulo: Submódulo 4.6-RS - Análise e tratamento dos dados hidroenergéticos e previsão e geração de cenários de vazões
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2023.12'
+  vigencia: 04/12/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.6-RS_2023.12.pdf
+- id: ons-sm-4.7-op
+  titulo: Submódulo 4.7-OP - Inclusão e atualização de condicionantes operativos hidráulicos dos aproveitamentos hidroelétricos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - operacional
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2024.10'
+  vigencia: 29/10/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.7-OP_2024.10.pdf
+- id: ons-sm-4.7-rs
+  titulo: Submódulo 4.7-RS - Inclusão e atualização de condicionantes operativos hidráulicos dos aproveitamentos hidroelétricos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2024.10'
+  vigencia: 29/10/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.7-RS_2024.10.pdf
+- id: ons-sm-4.8-op
+  titulo: Submódulo 4.8-OP - Acompanhamento e previsão meteorológica e climática
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - operacional
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2025.03'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.8-OP_2025.03.pdf
+- id: ons-sm-4.8-rs
+  titulo: Submódulo 4.8-RS - Acompanhamento e previsão meteorológica e climática
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-4
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 4 (Programação da Operação)
+  versao: '2025.02'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%204.8-RS_2025.02.pdf
+- id: ons-sm-5.1-op
+  titulo: Submódulo 5.1-OP - Operação do Sistema e das instalações da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2022.08'
+  vigencia: 10/08/2022
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/S%C3%BAbmodulo%205.1-OP_2022.08.pdf
+- id: ons-sm-5.1-rs
+  titulo: Submódulo 5.1-RS - Operação do Sistema e das instalações da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/S%C3%BAbmodulo%205.1-RS_2020.12.pdf
+- id: ons-sm-5.2-op
+  titulo: Submódulo 5.2-OP - Execução de intervenções
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.2-OP_2020.12.pdf
+- id: ons-sm-5.2-rs
+  titulo: Submódulo 5.2-RS - Execução de intervenções
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.2-RS_2020.12.pdf
+- id: ons-sm-5.3-op
+  titulo: Submódulo 5.3-OP - Controle da geração
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.3-OP_2020.12.pdf
+- id: ons-sm-5.3-rs
+  titulo: Submódulo 5.3-RS - Controle da geração
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.3-RS_2020.12.pdf
+- id: ons-sm-5.4-op
+  titulo: Submódulo 5.4-OP - Controle da transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.4-OP_2025.02.pdf
+- id: ons-sm-5.4-rs
+  titulo: Submódulo 5.4-RS - Controle da transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.4-RS_2020.12.pdf
+- id: ons-sm-5.5-op
+  titulo: Submódulo 5.5-OP - Operação hidráulica de reservatórios
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.5-OP_2020.12.pdf
+- id: ons-sm-5.5-rs
+  titulo: Submódulo 5.5-RS - Operação hidráulica de reservatórios
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.5-RS_2020.12.pdf
+- id: ons-sm-5.6-op
+  titulo: Submódulo 5.6-OP - Operação em contingência
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.6-OP_2020.12.pdf
+- id: ons-sm-5.6-rs
+  titulo: Submódulo 5.6-RS - Operação em contingência
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.6-RS_2020.12.pdf
+- id: ons-sm-5.7-op
+  titulo: Submódulo 5.7-OP - Gerenciamento da carga
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.7-OP_2020.12.pdf
+- id: ons-sm-5.7-rs
+  titulo: Submódulo 5.7-RS - Gerenciamento da carga
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.7-RS_2020.12.pdf
+- id: ons-sm-5.8-op
+  titulo: Submódulo 5.8-OP - Recomposição da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.8-OP_2020.12.pdf
+- id: ons-sm-5.8-rs
+  titulo: Submódulo 5.8-RS - Recomposição da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.8-RS_2020.12.pdf
+- id: ons-sm-5.9-op
+  titulo: Submódulo 5.9-OP - Manutenção dos serviços de telecomunicações que atendem a operação do Sistema Interligado Nacional
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.9-OP_2020.12.pdf
+- id: ons-sm-5.9-rs
+  titulo: Submódulo 5.9-RS - Manutenção dos serviços de telecomunicações que atendem a operação do Sistema Interligado Nacional
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.9-RS_2020.12.pdf
+- id: ons-sm-5.10-op
+  titulo: Submódulo 5.10-OP - Operação teleassistida das instalações da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - operacional
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2025.03'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.10-OP_2025.03.pdf
+- id: ons-sm-5.10-rs
+  titulo: Submódulo 5.10-RS - Operação teleassistida das instalações da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-5
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 5 (Operação do Sistema)
+  versao: '2025.02'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%205.10-RS_2025.02.pdf
+- id: ons-sm-6.1-op
+  titulo: Submódulo 6.1-OP - Elaboração dos informes e boletins da Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.1-OP_2020.12.pdf
+- id: ons-sm-6.1-rs
+  titulo: Submódulo 6.1-RS - Elaboração dos informes e boletins da Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.1-RS_2020.12.pdf
+- id: ons-sm-6.2-op
+  titulo: Submódulo 6.2-OP - Análise da operação, ocorrência e perturbações e acompanhamento das providências
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.12'
+  vigencia: 20/12/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.2-OP_2021.06.docx_907d3323-9273-4b05-ad8f-b821f6e5d533.pdf
+- id: ons-sm-6.2-rs
+  titulo: Submódulo 6.2-RS - Análise da operação, ocorrência e perturbações e acompanhamento das providências
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.2-RS_2021.06.pdf
+- id: ons-sm-6.3-pr
+  titulo: Submódulo 6.3-PR - Elaboração do Relatório de Análise de Perturbação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.3-PR_2021.06.pdf
+- id: ons-sm-6.3-rs
+  titulo: Submódulo 6.3-RS - Elaboração do Relatório de Análise de Perturbação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.3-RS_2021.06.pdf
+- id: ons-sm-6.4-op
+  titulo: Submódulo 6.4-OP - Análise de Falhas em Equipamentos e Linhas de Transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.4-OP_2021.06.pdf
+- id: ons-sm-6.4-rs
+  titulo: Submódulo 6.4-RS - Análise de Falhas em Equipamentos e Linhas de Transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.4-RS_2021.06.pdf
+- id: ons-sm-6.5-pr
+  titulo: Submódulo 6.5-PR - Apuração da geração e de indisponibilidade de empreendimentos de geração
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.06'
+  vigencia: 08/06/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.5-PR_2025.06.pdf
+- id: ons-sm-6.5-rs
+  titulo: Submódulo 6.5-RS - Apuração da geração e de indisponibilidade de empreendimentos de geração
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.06'
+  vigencia: 08/06/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.5-RS_2025.06.pdf
+- id: ons-sm-6.6-op
+  titulo: Submódulo 6.6-OP - Apuração dos serviços ancilares
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.6-OP_2025.02.pdf
+- id: ons-sm-6.6-rs
+  titulo: Submódulo 6.6-RS - Apuração dos serviços ancilares
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.6-RS_2025.02.pdf
+- id: ons-sm-6.7-pr
+  titulo: Submódulo 6.7-PR - Apuração de indisponibilidade, restrição da capacidade operativa e sobrecarga nas instalações de transmissão da Rede Básica e das Interligações Internacionais
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.06'
+  vigencia: 08/06/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.7-PR_2025.06.pdf
+- id: ons-sm-6.7-rs
+  titulo: Submódulo 6.7-RS - Apuração de indisponibilidade, restrição da capacidade operativa e sobrecarga nas instalações de transmissão da Rede Básica e das Interligações Internacionais
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2026.04'
+  vigencia: ''
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.7-RS_2026.04_Retificado.pdf
+- id: ons-sm-6.8-pr
+  titulo: Submódulo 6.8-PR - Apuração dos Montantes de Uso do Sistema de Transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.06'
+  vigencia: 08/06/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.8-PR_2025.06.pdf
+- id: ons-sm-6.8-rs
+  titulo: Submódulo 6.8-RS - Apuração dos Montantes de Uso do Sistema de Transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.06'
+  vigencia: 08/06/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.8-RS_2025.06.pdf
+- id: ons-sm-6.9-pr
+  titulo: Submódulo 6.9-PR - Acompanhamento da manutenção de equipamentos e linhas de transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.02'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.9-PR_2025.02.pdf
+- id: ons-sm-6.9-rs
+  titulo: Submódulo 6.9-RS - Acompanhamento da manutenção de equipamentos e linhas de transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.02'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.9-RS_2025.02.pdf
+- id: ons-sm-6.10-op
+  titulo: Submódulo 6.10-OP - Avaliação do desempenho dos serviços de telecomunicações que atendem a operação do Sistema Interligado Nacional
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.10-OP_2020.12.pdf
+- id: ons-sm-6.10-rs
+  titulo: Submódulo 6.10-RS - Avaliação do desempenho dos serviços de telecomunicações que atendem a operação do Sistema Interligado Nacional
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.10-RS_2020.12.pdf
+- id: ons-sm-6.11-op
+  titulo: Submódulo 6.11-OP - Manutenção e avaliação dos sistemas de supervisão e controle
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.03'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.11-OP_2025.03.pdf
+- id: ons-sm-6.11-rs
+  titulo: Submódulo 6.11-RS - Manutenção e avaliação dos sistemas de supervisão e controle
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2025.02'
+  vigencia: 30/04/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.11-RS_2025.02.pdf
+- id: ons-sm-6.12-op
+  titulo: Submódulo 6.12-OP - Análise estatística de desligamentos forçados e do desempenho dos sistemas de proteção
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.12-OP_2021.06.pdf
+- id: ons-sm-6.12-rs
+  titulo: Submódulo 6.12-RS - Análise estatística de desligamentos forçados e do desempenho dos sistemas de proteção
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.12-RS_2021.06.pdf
+- id: ons-sm-6.13-op
+  titulo: Submódulo 6.13-OP - Diagnóstico dos sistemas de proteção e controle
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.13-OP_2026.04.pdf
+- id: ons-sm-6.13-rs
+  titulo: Submódulo 6.13-RS - Diagnóstico dos sistemas de proteção e controle
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.13-RS_2026.04.pdf
+- id: ons-sm-6.14-op
+  titulo: Submódulo 6.14-OP - Monitoramento dos Esquemas Regionais de Alívio de Carga
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.11'
+  vigencia: 15/11/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.14-OP_2021.11.pdf
+- id: ons-sm-6.14-rs
+  titulo: Submódulo 6.14-RS - Monitoramento dos Esquemas Regionais de Alívio de Carga
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.14-RS_2021.06.pdf
+- id: ons-sm-6.15-op
+  titulo: Submódulo 6.15-OP - Gerenciamento da qualidade da energia elétrica da Rede Básica
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.15-OP_2026.04.pdf
+- id: ons-sm-6.15-rs
+  titulo: Submódulo 6.15-RS - Gerenciamento da qualidade da energia elétrica da Rede Básica
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.15-RS_2026.04.pdf
+- id: ons-sm-6.16-op
+  titulo: Submódulo 6.16-OP - Manutenção do Sistema de Medição para Faturamento
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.16-OP_2026.04.pdf
+- id: ons-sm-6.16-rs
+  titulo: Submódulo 6.16-RS - Manutenção do Sistema de Medição para Faturamento
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.16-RS_2026.04.pdf
+- id: ons-sm-6.17-op
+  titulo: Submódulo 6.17-OP - Coleta de dados de medição para faturamento
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.17-OP_2026.04.pdf
+- id: ons-sm-6.17-rs
+  titulo: Submódulo 6.17-RS - Coleta de dados de medição para faturamento
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.17-RS_2020.12.pdf
+- id: ons-sm-6.18-op
+  titulo: Submódulo 6.18-OP - Auditagem dos dados de entrada do PMO e suas revisões semanais, dos dados de entrada para formação do CMO em base semi-horária e dos dados de geração apurados
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - operacional
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2023.01'
+  vigencia: 03/12/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.18-OP_2023.01.pdf
+- id: ons-sm-6.18-rs
+  titulo: Submódulo 6.18-RS - Auditagem dos dados de entrada do PMO e suas revisões semanais, dos dados de entrada para formação do CMO em base semi-horária e dos dados de geração apurados
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-6
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 6 (Avaliação da Operação)
+  versao: '2023.01'
+  vigencia: 03/12/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%206.18-RS_2023.01.pdf
+- id: ons-sm-7.1-pr
+  titulo: Submódulo 7.1-PR - Acesso às instalações de transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.1-PR_2026.04.pdf
+- id: ons-sm-7.1-rs
+  titulo: Submódulo 7.1-RS - Acesso às instalações de transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.1-RS_2026.04.pdf
+- id: ons-sm-7.2-pr
+  titulo: Submódulo 7.2-PR - Classificação de modalidade de operação de usinas
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2022.10'
+  vigencia: 02/10/2022
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.2-PR_2022.10.docx_99cfec1a-9617-467a-9d52-426b6ff02a0a.pdf
+- id: ons-sm-7.2-rs
+  titulo: Submódulo 7.2-RS - Classificação de modalidade de operação de usinas
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2023.12'
+  vigencia: 04/12/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.2-RS_2023.12.pdf
+- id: ons-sm-7.3-pr
+  titulo: Submódulo 7.3-PR - Verificação da conformidade das instalações de transmissão aos requisitos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2024.04'
+  vigencia: 31/07/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.3-PR_2024.04.pdf
+- id: ons-sm-7.3-rs
+  titulo: Submódulo 7.3-RS - Verificação da conformidade das instalações de transmissão aos requisitos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2024.04'
+  vigencia: 31/07/2024
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.3-RS_2024.04.pdf
+- id: ons-sm-7.4-op
+  titulo: Submódulo 7.4-OP - Estudos pré-operacionais de integração de instalações da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - operacional
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2024.04'
+  vigencia: ''
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.4-OP_2024.04%20retificado.pdf
+- id: ons-sm-7.4-rs
+  titulo: Submódulo 7.4-RS - Estudos pré-operacionais de integração de instalações da Rede de Operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2024.04'
+  vigencia: ''
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.4-RS_2024.04%20retificado%202.pdf
+- id: ons-sm-7.5-op
+  titulo: Submódulo 7.5-OP - Implantação de Sistemas Especiais de Proteção
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - operacional
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.5-OP_2020.12.pdf
+- id: ons-sm-7.5-rs
+  titulo: Submódulo 7.5-RS - Implantação de Sistemas Especiais de Proteção
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.5-RS_2020.12.pdf
+- id: ons-sm-7.6-op
+  titulo: Submódulo 7.6-OP - Implantação das proteções de caráter sistêmico
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - operacional
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.6-OP_2026.04.pdf
+- id: ons-sm-7.6-rs
+  titulo: Submódulo 7.6-RS - Implantação das proteções de caráter sistêmico
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.6-RS_2026.04.pdf
+- id: ons-sm-7.7-pr
+  titulo: Submódulo 7.7-PR - Avaliação de enchimento de reservatório e emissão de declaração para integração de reservatório
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.7-PR_2020.12.pdf
+- id: ons-sm-7.7-rs
+  titulo: Submódulo 7.7-RS - Avaliação de enchimento de reservatório e emissão de declaração para integração de reservatório
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.7-RS_2020.12.pdf
+- id: ons-sm-7.8-op
+  titulo: Submódulo 7.8-OP - Avaliação do impacto do acesso ou integração à Rede Básica de instalações com elementos não lineares ou especiais
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - operacional
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.8-OP_2026.04.pdf
+- id: ons-sm-7.8-rs
+  titulo: Submódulo 7.8-RS - Avaliação do impacto do acesso ou integração à Rede Básica de instalações com elementos não lineares ou especiais
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.8-RS_2026.04.pdf
+- id: ons-sm-7.9-op
+  titulo: Submódulo 7.9-OP - Implantação dos sistemas de supervisão e controle para a operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - operacional
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2022.10'
+  vigencia: 27/10/2022
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/S%C3%BAbmodulo%207.9-OP_2022.10.pdf
+- id: ons-sm-7.9-rs
+  titulo: Submódulo 7.9-RS - Implantação dos sistemas de supervisão e controle para a operação
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.9-RS_2020.12.pdf
+- id: ons-sm-7.10-op
+  titulo: Submódulo 7.10-OP - Implantação e análise do sistema de registro de perturbações
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - operacional
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.10-OP_2021.06.pdf
+- id: ons-sm-7.10-rs
+  titulo: Submódulo 7.10-RS - Implantação e análise do sistema de registro de perturbações
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.10-RS_2021.06.pdf
+- id: ons-sm-7.11-op
+  titulo: Submódulo 7.11-OP - Implantação do Sistema de Medição para Faturamento
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - operacional
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2023.03'
+  vigencia: 20/03/2023
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/S%C3%BAbmodulo%207.11-OP_2023.03.pdf
+- id: ons-sm-7.11-rs
+  titulo: Submódulo 7.11-RS - Implantação do Sistema de Medição para Faturamento
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.11-RS_2026.04.pdf
+- id: ons-sm-7.12-op
+  titulo: Submódulo 7.12-OP - Implantação dos serviços de telecomunicações para atendimento às necessidades do Sistema Interligado Nacional
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - operacional
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.12-OP_2020.12.pdf
+- id: ons-sm-7.12-rs
+  titulo: Submódulo 7.12-RS - Implantação dos serviços de telecomunicações para atendimento às necessidades do Sistema Interligado Nacional
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.12-RS_2020.12.pdf
+- id: ons-sm-7.13-pr
+  titulo: Submódulo 7.13-PR - Emissão de declaração de atendimento aos Procedimentos de Rede para instalações de geração
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.13-PR_2026.04.pdf
+- id: ons-sm-7.13-rs
+  titulo: Submódulo 7.13-RS - Emissão de declaração de atendimento aos Procedimentos de Rede para instalações de geração
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.13-RS_2020.12.pdf
+- id: ons-sm-7.14-pr
+  titulo: Submódulo 7.14-PR - Emissão de declaração de atendimento aos Procedimentos de Rede para instalações de distribuição, autoprodutor com carga maior que geração, consumidor livre e agente de exportação
+    ou importação de energia
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2025.12'
+  vigencia: 31/12/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.14-PR_2025.12.pdf
+- id: ons-sm-7.14-rs
+  titulo: Submódulo 7.14-RS - Emissão de declaração de atendimento aos Procedimentos de Rede para instalações de distribuição, autoprodutor com carga maior que geração, consumidor livre e agente de exportação
+    ou importação de energia
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2025.12'
+  vigencia: 31/12/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.14-RS_2025.12.pdf
+- id: ons-sm-7.15-pr
+  titulo: Submódulo 7.15-PR - Emissão de Termo de Liberação para instalações de transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2025.08'
+  vigencia: 31/12/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.15-PR_2025.08.pdf
+- id: ons-sm-7.15-rs
+  titulo: Submódulo 7.15-RS - Emissão de Termo de Liberação para instalações de transmissão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2025.12'
+  vigencia: 31/12/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.15-RS_2025.12.pdf
+- id: ons-sm-7.16-pr
+  titulo: Submódulo 7.16-PR - Conexão à transmissão e inspeções e ensaios nas instalações de conexão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.16-PR_2020.12.pdf
+- id: ons-sm-7.16-rs
+  titulo: Submódulo 7.16-RS - Conexão à transmissão e inspeções e ensaios nas instalações de conexão
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  - distribuicao
+  temas:
+  - procedimentos-de-rede
+  - modulo-7
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 7 (Integração de Instalações)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%207.16-RS_2020.12.pdf
+- id: ons-sm-8.1-pr
+  titulo: Submódulo 8.1-PR - Administração dos Contratos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - comercializacao
+  temas:
+  - procedimentos-de-rede
+  - modulo-8
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 8 (Administração dos Contratos e Contabilização Financeira)
+  versao: '2025.06'
+  vigencia: 03/06/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%208.1-PR_2025.06.pdf
+- id: ons-sm-8.1-rs
+  titulo: Submódulo 8.1-RS - Administração dos Contratos
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - comercializacao
+  temas:
+  - procedimentos-de-rede
+  - modulo-8
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 8 (Administração dos Contratos e Contabilização Financeira)
+  versao: '2025.02'
+  vigencia: 28/02/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%208.1-RS_2025.02.pdf
+- id: ons-sm-8.2-op
+  titulo: Submódulo 8.2-OP - Disponibilização de dados para cálculo tarifário
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - comercializacao
+  temas:
+  - procedimentos-de-rede
+  - modulo-8
+  - operacional
+  ato: Procedimentos de Rede - Módulo 8 (Administração dos Contratos e Contabilização Financeira)
+  versao: '2022.10'
+  vigencia: 17/10/2022
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%208.2-OP_2022.10.pdf
+- id: ons-sm-8.2-rs
+  titulo: Submódulo 8.2-RS - Disponibilização de dados para cálculo tarifário
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - comercializacao
+  temas:
+  - procedimentos-de-rede
+  - modulo-8
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 8 (Administração dos Contratos e Contabilização Financeira)
+  versao: '2021.08'
+  vigencia: 16/09/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%208.2-RS_2021.08.docx_46d766a3-02eb-4b89-8efd-4152a9ad442e.pdf
+- id: ons-sm-8.3-pr
+  titulo: Submódulo 8.3-PR - Apuração mensal de serviços e encargos da transmissão e encargos setoriais
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - comercializacao
+  temas:
+  - procedimentos-de-rede
+  - modulo-8
+  - procedimental
+  ato: Procedimentos de Rede - Módulo 8 (Administração dos Contratos e Contabilização Financeira)
+  versao: '2025.06'
+  vigencia: 08/06/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%208.3-PR_2025.06.pdf
+- id: ons-sm-8.3-rs
+  titulo: Submódulo 8.3-RS - Apuração mensal de serviços e encargos da transmissão e encargos setoriais
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - comercializacao
+  temas:
+  - procedimentos-de-rede
+  - modulo-8
+  - responsabilidades
+  ato: Procedimentos de Rede - Módulo 8 (Administração dos Contratos e Contabilização Financeira)
+  versao: '2025.06'
+  vigencia: 08/06/2025
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%208.3-RS_2025.06.pdf
+- id: ons-sm-9.1-in
+  titulo: Submódulo 9.1-IN - Indicadores de confiabilidade da Rede Básica
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-9
+  - indicadores
+  ato: Procedimentos de Rede - Módulo 9 (Indicadores)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%209.1-IN_2026.04.pdf
+- id: ons-sm-9.2-in
+  titulo: Submódulo 9.2-IN - Indicadores de desempenho de equipamentos e linhas de transmissão e das funções transmissão e geração
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-9
+  - indicadores
+  ato: Procedimentos de Rede - Módulo 9 (Indicadores)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%209.2-IN_2020.12.pdf
+- id: ons-sm-9.3-in
+  titulo: Submódulo 9.3-IN - Indicadores de desempenho dos sistemas de proteção
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-9
+  - indicadores
+  ato: Procedimentos de Rede - Módulo 9 (Indicadores)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%209.3-IN_2020.12.pdf
+- id: ons-sm-9.4-in
+  titulo: Submódulo 9.4-IN - Indicadores de desempenho das programações eletroenergética, de manutenção e de intervenção
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-9
+  - indicadores
+  ato: Procedimentos de Rede - Módulo 9 (Indicadores)
+  versao: '2020.12'
+  vigencia: 31/12/2020
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%209.4-IN_2020.12.pdf
+- id: ons-sm-9.5-in
+  titulo: Submódulo 9.5-IN - Indicadores de cumprimento de providências
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-9
+  - indicadores
+  ato: Procedimentos de Rede - Módulo 9 (Indicadores)
+  versao: '2021.06'
+  vigencia: 01/07/2021
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%209.5-IN_2021.06.pdf
+- id: ons-sm-9.6-in
+  titulo: Submódulo 9.6-IN - Indicadores de desempenho dos sistemas de supervisão e controle e dos serviços de telecomunicações
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-9
+  - indicadores
+  ato: Procedimentos de Rede - Módulo 9 (Indicadores)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%209.6-IN_2026.04.pdf
+- id: ons-sm-9.7-in
+  titulo: Submódulo 9.7-IN - Indicadores de qualidade da energia elétrica da Rede Básica
+  orgao: ONS
+  tipo: procedimento
+  segmentos:
+  - transmissao
+  - geracao
+  temas:
+  - procedimentos-de-rede
+  - modulo-9
+  - indicadores
+  ato: Procedimentos de Rede - Módulo 9 (Indicadores)
+  versao: '2026.04'
+  vigencia: 30/04/2026
+  pagina: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+  url: https://proxyportais.ons.org.br/ons.portalempregado.proxy/garapi/api/processo/retornarpdf?url=/sites/soumaisons/portalgar/ecmpdf/Subm%C3%B3dulo%209.7-IN_2026.04.pdf

@@ -1,0 +1,116 @@
+# Fontes de dados abertos e APIs do Setor Elétrico Brasileiro
+# Verificadas em 2026-12-06 (status: ok = API respondeu a um cliente automatizado comum;
+# bloqueado = respondeu com bloqueio anti-robô; nao-testado = não verificado).
+
+portais:
+  - id: aneel
+    nome: "Portal de Dados Abertos da ANEEL"
+    tipo: ckan
+    base: https://dadosabertos.aneel.gov.br
+    api: https://dadosabertos.aneel.gov.br/api/3/action/
+    status: ok
+    conjuntos: 72
+    licenca: "Dados abertos (ver cada conjunto)"
+    notas: "Recursos com datastore_active=true aceitam consultas por datastore_search / datastore_search_sql. Arquivos grandes são publicados em CSV/ZIP/Parquet."
+  - id: ons
+    nome: "Portal de Dados Abertos do ONS"
+    tipo: ckan
+    base: https://dados.ons.org.br
+    api: https://dados.ons.org.br/api/3/action/
+    status: ok
+    conjuntos: 89
+    licenca: "CC-BY 4.0"
+    notas: "Arquivos hospedados no bucket público s3://ons-aws-prod-opendata (AWS Open Data Registry). O ONS mantém um servidor MCP oficial: github.com/ONSBR/TIAGO-Dados-Abertos."
+  - id: ccee
+    nome: "Portal de Dados Abertos da CCEE"
+    tipo: ckan
+    base: https://dadosabertos.ccee.org.br
+    api: https://dadosabertos.ccee.org.br/api/3/action/
+    status: bloqueado
+    notas: "Bloqueia clientes automatizados sem liberação. Acesse pelo navegador ou solicite liberação à CCEE."
+  - id: dados-gov-br
+    nome: "Portal Brasileiro de Dados Abertos (dados.gov.br)"
+    tipo: ckan
+    base: https://dados.gov.br
+    status: nao-testado
+    notas: "API exige token de acesso gerado no portal."
+
+repositorios_documentais:
+  - id: aneel-gitlab
+    nome: "GitLab público da ANEEL - Central de Conteúdos"
+    base: https://git.aneel.gov.br/publico/centralconteudo
+    status: bloqueado
+    notas: "Público: hospeda o PRODIST e outros procedimentos regulatórios com histórico completo de versões, com download livre pelo navegador. Clientes automatizados (inclusive a API REST do GitLab) recebem HTTP 403 do Cloudflare: baixe pelo navegador e rode `seb coletar`."
+  - id: aneel-biblioteca
+    nome: "Biblioteca Virtual da ANEEL (legislação: REN, REH, Despachos)"
+    base: https://biblioteca.aneel.gov.br/
+    status: bloqueado
+    notas: "Arquivos em www2.aneel.gov.br/cedoc/ respondem 403 a clientes automatizados."
+  - id: ons-procedimentos-de-rede
+    nome: "Procedimentos de Rede do ONS (vigentes)"
+    base: https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes
+    status: ok
+    notas: "Página dinâmica (JavaScript); a lista de submódulos não vem no HTML. Busca avançada em /procedimentos-de-rede/busca-avancada."
+  - id: planalto
+    nome: "Legislação federal compilada (Planalto)"
+    base: https://www.planalto.gov.br/ccivil_03/
+    status: nao-testado
+
+conjuntos_recomendados:
+  # Conjuntos de maior interesse para coordenação e gerência da OPERAÇÃO.
+  aneel:
+    - id: indicadores-coletivos-de-continuidade-dec-e-fec
+      uso: "DEC/FEC apurados e limites por conjunto elétrico; compensações"
+    - id: interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao
+      uso: "Registro de interrupções (causa, duração, UCs atingidas)"
+    - id: ocorrencias-emergenciais-nas-redes-de-distribuicao
+      uso: "Ocorrências emergenciais e tempos de atendimento"
+    - id: atendimento-ocorrencias-emergenciais
+      uso: "Indicadores de atendimento a emergências (TMP, TMD, TME, TMAE)"
+    - id: indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente
+      uso: "DRP/DRC e conformidade de tensão"
+    - id: indger-indicadores-gerenciais-da-distribuicao
+      uso: "Indicadores gerenciais da distribuição"
+    - id: evento-situacao-de-emergencia
+      uso: "Eventos declarados como situação de emergência"
+    - id: seguranca-do-trabalho-e-das-instalacoes
+      uso: "Acidentes de trabalho e com terceiros na rede"
+    - id: base-de-dados-geografica-da-distribuidora-bdgd
+      uso: "Ativos de rede georreferenciados (Módulo 10)"
+    - id: qualidade-do-atendimento-comercial
+      uso: "Prazos de serviços comerciais (ligação, religação etc.)"
+    - id: tarifas-distribuidoras-energia-eletrica
+      uso: "Tarifas homologadas por distribuidora"
+    - id: bandeiras-tarifarias
+      uso: "Acionamento das bandeiras"
+    - id: relacao-de-empreendimentos-de-geracao-distribuida
+      uso: "MMGD conectada por distribuidora/município"
+    - id: desempenho-das-concessionarias-de-transmissao
+      uso: "Desempenho das transmissoras"
+    - id: audiencias-e-consultas-publicas
+      uso: "Acompanhar mudanças regulatórias em discussão"
+  ons:
+    - id: interrupcao_carga
+      uso: "Interrupções de carga na Rede Básica/SIN"
+    - id: carga-energia
+      uso: "Carga de energia por subsistema"
+    - id: curva-carga
+      uso: "Curva de carga horária"
+    - id: ind_qualid_dfp_regime
+      uso: "Indicador de qualidade - desvio de frequência em regime"
+    - id: ind_confiarb_energianaosuprida
+      uso: "Energia não suprida"
+    - id: ind_disponibilidade_ft_trlt
+      uso: "Disponibilidade de linhas e transformadores"
+    - id: linha-transmissao
+      uso: "Cadastro de linhas de transmissão"
+    - id: subestacao
+      uso: "Cadastro de subestações"
+    - id: ear-diario-por-subsistema
+      uso: "Energia armazenada"
+    - id: cmo-semi-horario
+      uso: "Custo marginal de operação"
+    - id: geracao-usina-2
+      uso: "Geração por usina"
+    - id: restricao_coff_fotovoltaica
+      uso: "Restrições de geração (constrained-off) fotovoltaica"

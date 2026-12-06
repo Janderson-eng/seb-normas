@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>seb-normas · Consulta regulatória do setor elétrico</title>
+<style>
+  :root { --fundo:#f6f7f9; --cartao:#fff; --texto:#1d2330; --sutil:#5b6475; --borda:#dfe3ea; --acento:#0b5cad; --marca:#fff1a8; --alerta:#9a5b00; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; background:var(--fundo); color:var(--texto); }
+  header { background:#12263f; color:#fff; padding:14px 24px; display:flex; gap:24px; align-items:baseline; flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0; font-weight:600; }
+  header small { color:#b9c6d8; }
+  nav { display:flex; gap:4px; padding:0 24px; background:#fff; border-bottom:1px solid var(--borda); flex-wrap:wrap; }
+  nav button { border:0; background:none; padding:12px 14px; font:inherit; color:var(--sutil); cursor:pointer; border-bottom:2px solid transparent; }
+  nav button.ativo { color:var(--acento); border-bottom-color:var(--acento); font-weight:600; }
+  main { max-width:1080px; margin:0 auto; padding:20px 24px 60px; }
+  .barra { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+  input, select { font:inherit; padding:9px 11px; border:1px solid var(--borda); border-radius:6px; background:#fff; }
+  input[type=search] { flex:1; min-width:260px; }
+  button.prim { font:inherit; padding:9px 16px; border:0; border-radius:6px; background:var(--acento); color:#fff; cursor:pointer; }
+  .cartao { background:var(--cartao); border:1px solid var(--borda); border-radius:8px; padding:12px 16px; margin:10px 0; }
+  .cartao h3 { margin:0 0 4px; font-size:15px; }
+  .meta { color:var(--sutil); font-size:13px; }
+  .alerta { color:var(--alerta); font-size:12px; font-weight:600; }
+  mark { background:var(--marca); padding:0 1px; }
+  a { color:var(--acento); }
+  .vazio { color:var(--sutil); padding:20px 0; }
+  .aviso { font-size:13px; color:var(--sutil); border-left:3px solid var(--borda); padding:4px 10px; margin:12px 0; }
+  .etq { display:inline-block; font-size:12px; padding:1px 7px; border-radius:10px; background:#e8eef7; color:#24476e; margin-right:4px; }
+  .lido { white-space:pre-wrap; font-size:14px; }
+  .oculto { display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>seb-normas</h1>
+  <small>Normas e dados abertos do Setor Elétrico Brasileiro · PRODIST · REN ANEEL · Procedimentos de Rede ONS</small>
+  <small id="status"></small>
+</header>
+<nav>
+  <button data-aba="busca" class="ativo">Pesquisar normas</button>
+  <button data-aba="roteiros">Roteiros da operação</button>
+  <button data-aba="glossario">Glossário</button>
+  <button data-aba="catalogo">Catálogo</button>
+  <button data-aba="dados">Dados abertos</button>
+</nav>
+<main>
+  <section id="busca">
+    <form class="barra" id="fBusca">
+      <input type="search" id="q" placeholder='Ex.: dia crítico · "interrupção programada" · DEC expurgo · religação prazo' autofocus>
+      <select id="orgao"><option value="">Todos os órgãos</option><option>ANEEL</option><option>ONS</option><option>Presidência</option><option>Interno</option></select>
+      <input id="doc" placeholder="Documento (ex.: prodist-m8)" size="22">
+      <button class="prim">Pesquisar</button>
+    </form>
+    <div class="aviso">Siglas do glossário são expandidas automaticamente (DEC → “duração equivalente”). Use aspas para frase exata. Os resultados indicam onde ler; a decisão se baseia no texto oficial vigente.</div>
+    <div id="rBusca"></div>
+  </section>
+  <section id="roteiros" class="oculto"><div id="rRoteiros"></div></section>
+  <section id="glossario" class="oculto">
+    <form class="barra" id="fGloss"><input type="search" id="qg" placeholder="Sigla ou termo (DEC, tensão precária, ERAC...)"><button class="prim">Buscar</button></form>
+    <div id="rGloss"></div>
+  </section>
+  <section id="catalogo" class="oculto"><div id="rCat"></div></section>
+  <section id="dados" class="oculto">
+    <form class="barra" id="fDados">
+      <select id="portal"><option value="aneel">ANEEL</option><option value="ons">ONS</option></select>
+      <input type="search" id="qd" placeholder="Ex.: continuidade, interrupção, carga, tensão">
+      <button class="prim">Buscar conjuntos</button>
+    </form>
+    <div class="aviso">Consulta em tempo real às APIs CKAN oficiais (dadosabertos.aneel.gov.br e dados.ons.org.br).</div>
+    <div id="rDados"></div>
+  </section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const api = async (u) => { const r = await fetch(u); const j = await r.json(); if (!r.ok) throw new Error(j.erro || r.status); return j; };
+
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("ativo", x === b));
+  document.querySelectorAll("main > section").forEach(s => s.classList.toggle("oculto", s.id !== b.dataset.aba));
+  if (b.dataset.aba === "roteiros") roteiros();
+  if (b.dataset.aba === "catalogo") cat();
+  if (b.dataset.aba === "glossario" && !$("#rGloss").innerHTML) gloss("");
+});
+
+async function pesquisar(q) {
+  $("#q").value = q;
+  document.querySelector('nav button[data-aba="busca"]').click();
+  const p = new URLSearchParams({q, orgao: $("#orgao").value, doc: $("#doc").value});
+  $("#rBusca").innerHTML = '<p class="vazio">Pesquisando…</p>';
+  try {
+    const j = await api("/api/buscar?" + p);
+    if (!j.resultados.length) { $("#rBusca").innerHTML = '<p class="vazio">Nenhum resultado. Tente menos palavras ou consulte o glossário.</p>'; return; }
+    $("#rBusca").innerHTML = `<p class="meta">${j.resultados.length} resultado(s) em ${j.info.ms} ms</p>` + j.resultados.map(r => `
+      <div class="cartao">
+        <h3>${esc(r.titulo)}</h3>
+        <div class="meta">${esc(r.secao)} · página ${r.pagina}
+          ${r.verificar ? '<span class="alerta"> · conferir vigência</span>' : ""}</div>
+        <p>${esc(r.trecho).replace(/«/g, "<mark>").replace(/»/g, "</mark>")}</p>
+        <div class="meta"><a href="#" onclick="lerPagina('${esc(r.doc_id)}', ${r.pagina}, this);return false">ler página</a>
+          · <a href="/arquivo/${encodeURIComponent(r.doc_id)}#page=${r.pagina}" target="_blank">abrir arquivo</a>
+          ${r.url ? ` · <a href="${esc(r.url)}" target="_blank" rel="noopener">fonte oficial</a>` : ""}</div>
+        <div class="lido"></div>
+      </div>`).join("");
+  } catch (e) { $("#rBusca").innerHTML = `<p class="vazio">Erro: ${esc(e.message)}</p>`; }
+}
+async function lerPagina(doc, pag, el) {
+  const alvo = el.closest(".cartao").querySelector(".lido");
+  if (alvo.innerHTML) { alvo.innerHTML = ""; return; }
+  const blocos = await api(`/api/pagina?doc=${encodeURIComponent(doc)}&pagina=${pag}`);
+  alvo.innerHTML = blocos.map(b => (b.secao ? `<b>${esc(b.secao)}</b>\n` : "") + esc(b.texto)).join("\n\n");
+}
+$("#fBusca").onsubmit = e => { e.preventDefault(); if ($("#q").value.trim()) pesquisar($("#q").value.trim()); };
+
+async function roteiros() {
+  const rs = await api("/api/roteiros");
+  $("#rRoteiros").innerHTML = rs.map(r => `
+    <div class="cartao"><h3>${esc(r.situacao)}</h3>
+      <div class="meta">${r.documentos.map(d => `<span class="etq">${esc(d)}</span>`).join("")}</div>
+      <p><a href="#" onclick='pesquisar(${JSON.stringify(r.consulta)});return false'>Pesquisar: “${esc(r.consulta)}”</a></p>
+      ${(r.dados || []).length ? `<div class="meta">Dados: ${r.dados.map(esc).join(", ")}</div>` : ""}
+    </div>`).join("");
+}
+async function gloss(q) {
+  const ts = await api("/api/glossario?q=" + encodeURIComponent(q));
+  $("#rGloss").innerHTML = ts.length ? ts.map(t => `
+    <div class="cartao"><h3>${t.sigla ? esc(t.sigla) + " — " : ""}${esc(t.nome)}</h3>
+      <p>${esc(t.definicao)}</p>
+      <div class="meta">Referência: ${(t.ref || []).map(esc).join(", ")} ·
+        <a href="#" onclick='pesquisar(${JSON.stringify(t.sigla || t.nome)});return false'>pesquisar nas normas</a></div>
+    </div>`).join("") : '<p class="vazio">Termo não encontrado.</p>';
+}
+$("#fGloss").onsubmit = e => { e.preventDefault(); gloss($("#qg").value.trim()); };
+
+async function cat() {
+  const ns = await api("/api/catalogo");
+  let grupo = "", html = "";
+  for (const n of ns) {
+    if (n.grupo !== grupo) { grupo = n.grupo; html += `<h2 style="font-size:16px;margin-top:24px">${esc(grupo.replace(/_/g, " "))}</h2>`; }
+    html += `<div class="cartao"><h3>${n.indexado ? "● " : "○ "}${esc(n.titulo)}</h3>
+      <div class="meta">${esc(n.id)} · ${esc(n.orgao)} ${n.ato ? "· " + esc(n.ato) : ""} ${n.versao ? "· v" + esc(n.versao) : ""}
+      ${n.verificar ? '<span class="alerta"> · conferir</span>' : ""}
+      ${n.pagina ? ` · <a href="${esc(n.pagina)}" target="_blank" rel="noopener">página oficial</a>` : ""}
+      ${n.url ? ` · <a href="${esc(n.url)}" target="_blank" rel="noopener">arquivo</a>` : ""}</div></div>`;
+  }
+  $("#rCat").innerHTML = '<p class="meta">● indexado localmente · ○ ainda não baixado/indexado</p>' + html;
+}
+
+$("#fDados").onsubmit = async e => {
+  e.preventDefault();
+  $("#rDados").innerHTML = '<p class="vazio">Consultando API…</p>';
+  try {
+    const j = await api(`/api/dados?portal=${$("#portal").value}&q=${encodeURIComponent($("#qd").value)}`);
+    $("#rDados").innerHTML = `<p class="meta">${j.total} conjunto(s)</p>` + j.conjuntos.map(c => `
+      <div class="cartao"><h3>${esc(c.titulo)}</h3>
+        <div class="meta">${esc(c.nome)} · atualizado em ${esc((c.atualizado || "").slice(0, 10))}</div>
+        <p>${esc(c.descricao)}</p>
+        <div class="meta">${c.recursos.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.formato || "arquivo")}: ${esc(r.nome)}</a>${r.consultavel ? " (API)" : ""}`).join("<br>")}</div>
+      </div>`).join("");
+  } catch (err) { $("#rDados").innerHTML = `<p class="vazio">Erro: ${esc(err.message)}</p>`; }
+};
+
+api("/api/status").then(s => $("#status").textContent = `${s.documentos} documentos · ${s.trechos} trechos indexados`).catch(() => {});
+</script>
+</body>
+</html>

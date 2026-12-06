@@ -1,0 +1,74 @@
+# Roteiros de orientação: situações típicas da gestão da OPERAÇÃO e onde buscar a regra.
+# Cada roteiro aponta documentos do catálogo e uma consulta pronta para `seb buscar`.
+# Os roteiros orientam onde procurar; a resposta está no texto oficial.
+
+roteiros:
+  - id: apuracao-continuidade
+    situacao: "Apurar ou contestar DEC/FEC de um conjunto; expurgos permitidos"
+    documentos: [prodist-m8, prodist-m1]
+    consulta: "expurgo interrupção apuração indicadores coletivos"
+    dados: [aneel:indicadores-coletivos-de-continuidade-dec-e-fec, aneel:interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao]
+  - id: compensacao-individual
+    situacao: "Calcular compensação por violação de DIC/FIC/DMIC/DICRI"
+    documentos: [prodist-m8]
+    consulta: "compensação violação limites DIC FIC DMIC"
+  - id: dia-critico
+    situacao: "Caracterizar dia crítico e tratar DICRI após temporal"
+    documentos: [prodist-m8, prodist-m1, ren-1137-2025]
+    consulta: "dia crítico ocorrências emergenciais"
+  - id: situacao-emergencia
+    situacao: "Declarar situação de emergência / evento climático severo e seus efeitos nos indicadores"
+    documentos: [prodist-m8, prodist-m4, prodist-m6, ren-1137-2025]
+    consulta: "situação de emergência evento climático"
+    dados: [aneel:evento-situacao-de-emergencia]
+  - id: atendimento-emergencial
+    situacao: "Tempos de atendimento a ocorrências emergenciais (TMP, TMD, TME, TMAE)"
+    documentos: [prodist-m8]
+    consulta: "tempo médio atendimento ocorrências emergenciais"
+    dados: [aneel:atendimento-ocorrencias-emergenciais, aneel:ocorrencias-emergenciais-nas-redes-de-distribuicao]
+  - id: desligamento-programado
+    situacao: "Avisar consumidores sobre interrupção programada (antecedência, meios)"
+    documentos: [ren-1000-2021, prodist-m4]
+    consulta: "interrupção programada aviso antecedência"
+  - id: manobras-intervencoes
+    situacao: "Procedimentos operativos, manobras e intervenções na rede de distribuição"
+    documentos: [prodist-m4]
+    consulta: "manobra intervenção centro de operação"
+  - id: relacionamento-ons
+    situacao: "Relacionamento operativo distribuidora x ONS (alívio de carga, recomposição, intervenções na Rede Básica)"
+    documentos: [prodist-m4, ons-pr-m5, ons-pr-m4, ons-pr-m2]
+    consulta: "alívio de carga recomposição ONS"
+  - id: conformidade-tensao
+    situacao: "Reclamação de nível de tensão: medição, prazos e regularização"
+    documentos: [prodist-m8]
+    consulta: "reclamação tensão medição prazo regularização"
+    dados: [aneel:indicadores-de-conformidade-do-nivel-de-tensao-em-regime-permanente]
+  - id: danos-eletricos
+    situacao: "Pedido de ressarcimento de danos elétricos: prazos de verificação e resposta"
+    documentos: [prodist-m9, ren-1000-2021]
+    consulta: "ressarcimento dano elétrico prazo verificação"
+  - id: religacao-suspensao
+    situacao: "Prazos de religação e regras de suspensão do fornecimento"
+    documentos: [ren-1000-2021]
+    consulta: "religação prazo suspensão fornecimento"
+  - id: conexao-mmgd
+    situacao: "Conexão de micro/minigeração distribuída: etapas e prazos"
+    documentos: [ren-1000-2021, prodist-m3, lei-14300-2022, ren-1059-2023]
+    consulta: "microgeração minigeração conexão prazo orçamento"
+  - id: poda-vegetacao
+    situacao: "Obrigações de poda de vegetação e manutenção preventiva"
+    documentos: [ren-1137-2025, prodist-m4]
+    consulta: "poda vegetação"
+  - id: envio-informacoes
+    situacao: "Informações a enviar à ANEEL e prazos (Módulo 6)"
+    documentos: [prodist-m6]
+    consulta: "envio informações prazo ANEEL"
+  - id: penalidades
+    situacao: "Fiscalização e penalidades aplicáveis à distribuidora"
+    documentos: [ren-846-2019]
+    consulta: "penalidade multa infração"
+  - id: seguranca-trabalho
+    situacao: "Segurança em serviços com eletricidade (desenergização, zona controlada)"
+    documentos: [nr-10]
+    consulta: "desenergização zona de risco"
+    dados: [aneel:seguranca-do-trabalho-e-das-instalacoes]

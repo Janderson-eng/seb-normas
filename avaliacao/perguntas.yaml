@@ -1,0 +1,68 @@
+# Conjunto de avaliação: perguntas típicas de gestão da operação, em linguagem natural,
+# com os documentos considerados corretos (relevância em nível de documento).
+# Restrito a documentos de download automático (ONS e dicionários ANEEL), para que
+# qualquer pessoa reproduza o experimento com `python ferramentas/avaliar.py`.
+# O PRODIST Módulo 8 (download manual) é a norma que define TMD, DRP/DRC e a compensação
+# por violação de DIC; quando indexado, também conta como resposta correta nessas perguntas.
+
+perguntas:
+  - q: "como é feita a recomposição do sistema após um blecaute"
+    ouro: [ons-sm-5.8-op, ons-sm-5.8-rs]
+  - q: "acompanhamento do desempenho do ERAC após eventos de subfrequência"
+    ouro: [ons-sm-6.14-op, ons-sm-6.14-rs]
+  - q: "quem elabora o relatório de análise de perturbação e em que prazo"
+    ouro: [ons-sm-6.3-pr, ons-sm-6.3-rs]
+  - q: "programar desligamento de equipamento para manutenção na rede de operação"
+    ouro: [ons-sm-4.2-pr, ons-sm-4.2-rs, ons-sm-5.2-op, ons-sm-5.2-rs]
+  - q: "limites de harmônicos e desequilíbrio de tensão na rede básica"
+    ouro: [ons-sm-2.9-rq, ons-sm-6.15-op, ons-sm-6.15-rs, ons-sm-9.7-in]
+  - q: "requisitos para o centro de operação do agente"
+    ouro: [ons-sm-2.16-rq]
+  - q: "o que fazer quando a perda de um equipamento leva o sistema a condição de emergência"
+    ouro: [ons-sm-5.6-op, ons-sm-5.6-rs]
+  - q: "corte manual de carga solicitado pelo ONS às distribuidoras"
+    ouro: [ons-sm-5.7-op, ons-sm-5.7-rs]
+  - q: "requisitos de proteção e teleproteção para conexão de instalação"
+    ouro: [ons-sm-2.11-rq]
+  - q: "previsão de carga informada pelas distribuidoras para o planejamento"
+    ouro: [ons-sm-3.5-op, ons-sm-3.5-rs, ons-sm-4.4-op, ons-sm-4.4-rs]
+  - q: "declaração de atendimento aos procedimentos de rede para distribuidora"
+    ouro: [ons-sm-7.14-pr, ons-sm-7.14-rs]
+  - q: "significado dos termos técnicos usados nos procedimentos de rede"
+    ouro: [ons-sm-1.2-pr]
+  - q: "controle de tensão e de carregamento das linhas de transmissão em tempo real"
+    ouro: [ons-sm-5.4-op, ons-sm-5.4-rs]
+  - q: "manutenção dos medidores de faturamento"
+    ouro: [ons-sm-6.16-op, ons-sm-6.16-rs, ons-sm-2.14-rq, ons-sm-7.11-op, ons-sm-7.11-rs]
+  - q: "indicadores de confiabilidade da rede básica"
+    ouro: [ons-sm-9.1-in]
+  - q: "apuração do MUST"
+    ouro: [ons-sm-6.8-pr, ons-sm-6.8-rs]
+  - q: "operação remota de subestações a partir de centro de operação"
+    ouro: [ons-sm-5.10-op, ons-sm-5.10-rs]
+  - q: "estudos de curto-circuito"
+    ouro: [ons-sm-3.12-op, ons-sm-3.12-rs, ons-sm-2.3-cr, ons-sm-2.3-mt]
+  - q: "previsão do tempo e alertas meteorológicos para a operação"
+    ouro: [ons-sm-4.8-op, ons-sm-4.8-rs]
+  - q: "campos do arquivo de DEC e FEC por conjunto"
+    ouro: [dd-aneel-continuidade]
+  - q: "tempo médio de deslocamento das equipes de emergência"
+    ouro: [dd-aneel-atendimento-emergencial, dd-aneel-ocorrencias-emergenciais, prodist-m8]
+  - q: "valor da compensação paga ao consumidor por violação do DIC"
+    ouro: [dd-aneel-compensacao-continuidade, prodist-m8]
+  - q: "causa e fato gerador da interrupção registrada"
+    ouro: [dd-aneel-interrupcoes]
+  - q: "leituras com tensão precária e crítica DRP DRC"
+    ouro: [dd-aneel-conformidade-tensao, prodist-m8]
+  - q: "decreto de calamidade pública reconhecido para a distribuidora"
+    ouro: [dd-aneel-situacao-emergencia]
+  - q: "análise de falhas em transformadores e linhas"
+    ouro: [ons-sm-6.4-op, ons-sm-6.4-rs, ons-sm-6.12-op, ons-sm-6.12-rs]
+  - q: "como o agente contesta uma não conformidade apontada pelo ONS"
+    ouro: [ons-sm-1.3-pr, ons-sm-1.3-rs]
+  - q: "requisitos mínimos para linhas de transmissão"
+    ouro: [ons-sm-2.7-rq]
+  - q: "implantação de sistemas especiais de proteção SEP"
+    ouro: [ons-sm-7.5-op, ons-sm-7.5-rs]
+  - q: "execução de intervenções de urgência"
+    ouro: [ons-sm-5.2-op, ons-sm-5.2-rs]

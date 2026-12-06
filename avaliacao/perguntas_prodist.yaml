@@ -1,0 +1,74 @@
+# Conjunto de avaliação do PRODIST: perguntas de gestão da distribuição em linguagem natural.
+# O gabarito (módulo onde está a regra) foi definido ANTES de qualquer busca no índice,
+# com base no escopo oficial de cada módulo, para evitar ajuste a posteriori.
+# Requer os PDFs do PRODIST em acervo/manual (download manual; ver README).
+# Perguntas cujo gabarito não está indexado são ignoradas pelo avaliador (ex.: Módulo 3 ausente).
+
+perguntas:
+  # Módulo 1 - Glossário
+  - q: "definição de unidade consumidora"
+    ouro: [prodist-m1]
+  - q: "o que se considera interrupção de longa duração"
+    ouro: [prodist-m1, prodist-m8]
+  # Módulo 2 - Planejamento da expansão
+  - q: "conteúdo do plano de desenvolvimento da distribuição"
+    ouro: [prodist-m2]
+  - q: "previsão de demanda para o planejamento da expansão da rede"
+    ouro: [prodist-m2]
+  # Módulo 3 - Conexão
+  - q: "etapas e prazos do parecer de acesso para conexão"
+    ouro: [prodist-m3]
+  - q: "requisitos de proteção para conexão de microgeração distribuída"
+    ouro: [prodist-m3]
+  # Módulo 4 - Procedimentos operativos
+  - q: "acordo operativo entre a distribuidora e o acessante"
+    ouro: [prodist-m4]
+  - q: "plano de contingência para eventos climáticos severos"
+    ouro: [prodist-m4]
+  - q: "comunicação aos consumidores durante eventos climáticos"
+    ouro: [prodist-m4, prodist-m6, prodist-m8]
+  - q: "procedimento de manobra e intervenção programada na rede de distribuição"
+    ouro: [prodist-m4]
+  # Módulo 5 - Medição
+  - q: "requisitos do sistema de medição de unidade consumidora do grupo A"
+    ouro: [prodist-m5]
+  - q: "periodicidade de leitura dos medidores"
+    ouro: [prodist-m5]
+  - q: "aferição do medidor solicitada pelo consumidor"
+    ouro: [prodist-m5]
+  # Módulo 6 - Informações requeridas
+  - q: "prazo de envio da base de dados geográfica à ANEEL"
+    ouro: [prodist-m6, prodist-m10]
+  - q: "informações que a distribuidora deve enviar periodicamente à ANEEL"
+    ouro: [prodist-m6]
+  # Módulo 7 - Perdas
+  - q: "metodologia de cálculo das perdas técnicas"
+    ouro: [prodist-m7]
+  - q: "apuração das perdas não técnicas"
+    ouro: [prodist-m7]
+  # Módulo 8 - Qualidade
+  - q: "limites de DIC e FIC por unidade consumidora"
+    ouro: [prodist-m8]
+  - q: "faixas de tensão adequada precária e crítica"
+    ouro: [prodist-m8]
+  - q: "alteração dos conjuntos de unidades consumidoras"
+    ouro: [prodist-m8]
+  - q: "indicadores de qualidade do atendimento telefônico"
+    ouro: [prodist-m8]
+  - q: "indicadores de acidentes de trabalho e com a população"
+    ouro: [prodist-m8]
+  - q: "limites de distorção harmônica de tensão"
+    ouro: [prodist-m8]
+  # Módulo 9 - Ressarcimento de danos
+  - q: "prazo para a distribuidora verificar o equipamento danificado"
+    ouro: [prodist-m9]
+  - q: "ressarcimento de aparelho queimado por oscilação na rede"
+    ouro: [prodist-m9]
+  # Módulo 10 - SIG regulatório
+  - q: "estrutura das tabelas da base de dados geográfica da distribuidora"
+    ouro: [prodist-m10]
+  # Módulo 11 - Fatura
+  - q: "informações obrigatórias na fatura de energia"
+    ouro: [prodist-m11]
+  - q: "indicadores de continuidade informados na conta de luz"
+    ouro: [prodist-m11, prodist-m8]

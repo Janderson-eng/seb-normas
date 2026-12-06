@@ -1,0 +1,20 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Acervo baixado e índice (gerados localmente; os documentos pertencem aos órgãos emissores)
+acervo/originais/
+acervo/manual/*
+!acervo/manual/LEIA-ME.md
+acervo/internos/*
+!acervo/internos/LEIA-ME.md
+acervo/indice.sqlite
+acervo/indice.sqlite-*
+acervo/dados/
+acervo/manifesto.json
+acervo/*.jsonl
